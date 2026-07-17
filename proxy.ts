@@ -6,5 +6,5 @@ export default createMiddleware({
 });
 
 export const config = {
-  matcher: ['/', '/(ca|es|en|fr)/:path*']
+  matcher: ['/((?!api|trpc|_next|_vercel|.*\\..*).*)']
 };

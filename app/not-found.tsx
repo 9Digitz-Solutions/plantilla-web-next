@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useTranslations } from "next-intl";
 
 export default function NotFound() {
-  const t = useTranslations("NotFound");
+  const t = useTranslations("404");
 
   return (
     <main className="flex min-h-screen flex-col items-center justify-center px-6 text-center">

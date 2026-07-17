@@ -24,16 +24,16 @@ export async function generateMetadata({
   });
 
   return {
-  metadataBase: new URL("https://POSAR DOMINI"),
+  metadataBase: new URL("https://posardomini.com"),
 
   alternates: {
     canonical: `/${locale}${path}`,
     languages: {
-      ca: `https://POSAR DOMINI/ca${path}`,
-      es: `https://POSAR DOMINI/es${path}`,
-      en: `https://POSAR DOMINI/en${path}`,
-      fr: `https://POSAR DOMINI/fr${path}`,
-      "x-default": `https://POSAR DOMINI/ca${path}`,
+      ca: `https://posardomini.com/ca${path}`,
+      es: `https://posardomini.com/es${path}`,
+      en: `https://posardomini.com/en${path}`,
+      fr: `https://posardomini.com/fr${path}`,
+      "x-default": `https://posardomini.com/ca${path}`,
     },
     },
 
@@ -75,11 +75,11 @@ export default async function LocaleLayout({
       <body className="bg-white text-black">
         <NextIntlClientProvider locale={locale} messages={messages}>
           <CookieProvider>
-          <Header />
-          <main className="min-h-screen">{children}</main>
-          <Footer />
-          <CookieBanner />
-          <CookiePreferencesModal />
+            <Header />
+            <main className="min-h-screen">{children}</main>
+            <Footer />
+            <CookieBanner />
+            <CookiePreferencesModal />
           </CookieProvider>
         </NextIntlClientProvider>
       </body>

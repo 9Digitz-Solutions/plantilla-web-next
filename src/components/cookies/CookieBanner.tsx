@@ -1,6 +1,5 @@
 "use client";
 
-import { useState } from "react";
 import Link from "next/link";
 import { useTranslations } from "next-intl";
 import { AnimatePresence, motion, Variants, Easing } from "framer-motion";
@@ -38,9 +37,8 @@ export default function CookieBanner() {
     hasConsent,
     acceptAll,
     rejectAll,
+    openPreferences,
   } = useCookieConsent();
-
-  const [isOpen, setIsOpen] = useState(false);
 
   if (hasConsent) return null;
 
@@ -53,9 +51,7 @@ export default function CookieBanner() {
   };
 
   const handleConfigure = () => {
-    // TODO:
-    // Obrirà CookiePreferencesModal
-    setIsOpen(true);
+    openPreferences();
   };
 
   return (
@@ -113,12 +109,6 @@ export default function CookieBanner() {
         </motion.div>
       </AnimatePresence>
 
-      {/* TODO:
-          <CookiePreferencesModal
-              isOpen={isOpen}
-              onClose={() => setIsOpen(false)}
-          />
-      */}
     </>
   );
 }

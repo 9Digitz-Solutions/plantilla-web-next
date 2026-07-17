@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
-    sitemap: "https://POSAR DOMINI/sitemap.xml",
+    sitemap: "https://posardomini.com/sitemap.xml",
   };
 }

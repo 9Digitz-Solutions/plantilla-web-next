@@ -1,7 +1,7 @@
 // app/sitemap.ts
 import { MetadataRoute } from "next";
 
-const baseUrl = "https://POSAR DOMINI";
+const baseUrl = "https://posardomini.com";
 
 const locales = ["ca", "es", "en", "fr"];
 

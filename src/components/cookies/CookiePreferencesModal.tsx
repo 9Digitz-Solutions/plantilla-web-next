@@ -2,17 +2,6 @@
 
 import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
-import {
-  Dialog,
-  Portal,
-  Switch,
-  Button,
-  VStack,
-  HStack,
-  Text,
-  Box,
-  CloseButton,
-} from "@chakra-ui/react";
 
 import { useCookieConsent } from "./CookieProvider";
 import { CookiePreferences } from "./cookieTypes";
@@ -48,83 +37,77 @@ export default function CookiePreferencesModal() {
     closePreferences();
   };
 
+  if (!isPreferencesOpen) return null;
+
   return (
-    <Dialog.Root
-      open={isPreferencesOpen}
-      onOpenChange={(details) => {
-        if (!details.open) {
-          closePreferences();
-        }
-      }}
-      placement="center"
-      size="lg"
-    >
-      <Portal>
-        <Dialog.Backdrop backdropFilter="blur(6px)" />
+    <div className="fixed inset-0 z-50 flex items-center justify-center">
+      <div
+        className="absolute inset-0 bg-black/40 backdrop-blur-sm"
+        onClick={closePreferences}
+      />
 
-        <Dialog.Positioner>
-          <Dialog.Content borderRadius="2xl">
-            <Dialog.Header className="flex items-center justify-between">
-              <Dialog.Title>
-                {t("preferencesTitle")}
-              </Dialog.Title>
+      <div className="relative z-10 w-full max-w-lg rounded-2xl bg-white p-6 shadow-xl">
+        <div className="mb-6 flex items-center justify-between">
+          <h2 className="text-lg font-semibold">
+            {t("preferencesTitle")}
+          </h2>
 
-              <Dialog.CloseTrigger asChild>
-                <CloseButton />
-              </Dialog.CloseTrigger>
-            </Dialog.Header>
+          <button
+            onClick={closePreferences}
+            className="flex h-8 w-8 items-center justify-center rounded-full text-gray-500 hover:bg-gray-100"
+            aria-label="Close"
+          >
+            ✕
+          </button>
+        </div>
 
-            <Dialog.Body>
-              <VStack align="stretch" gap={6}>
-                <CookieRow
-                  title={t("necessary")}
-                  description={t("necessaryDescription")}
-                  checked
-                  disabled
-                />
+        <div className="space-y-5">
+          <CookieRow
+            title={t("necessary")}
+            description={t("necessaryDescription")}
+            checked
+            disabled
+          />
 
-                <CookieRow
-                  title={t("preferences")}
-                  description={t("preferencesDescription")}
-                  checked={localPreferences.preferences}
-                  onChange={() => toggle("preferences")}
-                />
+          <CookieRow
+            title={t("preferences")}
+            description={t("preferencesDescription")}
+            checked={localPreferences.preferences}
+            onChange={() => toggle("preferences")}
+          />
 
-                <CookieRow
-                  title={t("analytics")}
-                  description={t("analyticsDescription")}
-                  checked={localPreferences.analytics}
-                  onChange={() => toggle("analytics")}
-                />
+          <CookieRow
+            title={t("analytics")}
+            description={t("analyticsDescription")}
+            checked={localPreferences.analytics}
+            onChange={() => toggle("analytics")}
+          />
 
-                <CookieRow
-                  title={t("marketing")}
-                  description={t("marketingDescription")}
-                  checked={localPreferences.marketing}
-                  onChange={() => toggle("marketing")}
-                />
-              </VStack>
-            </Dialog.Body>
+          <CookieRow
+            title={t("marketing")}
+            description={t("marketingDescription")}
+            checked={localPreferences.marketing}
+            onChange={() => toggle("marketing")}
+          />
+        </div>
 
-            <Dialog.Footer gap={3}>
-              <Button
-                variant="outline"
-                onClick={closePreferences}
-              >
-                {t("cancel")}
-              </Button>
+        <div className="mt-6 flex justify-end gap-3">
+          <button
+            onClick={closePreferences}
+            className="rounded-lg border border-gray-300 px-4 py-2 text-sm font-medium hover:bg-gray-50"
+          >
+            {t("cancel")}
+          </button>
 
-              <Button
-                colorPalette="blue"
-                onClick={handleSave}
-              >
-                {t("save")}
-              </Button>
-            </Dialog.Footer>
-          </Dialog.Content>
-        </Dialog.Positioner>
-      </Portal>
-    </Dialog.Root>
+          <button
+            onClick={handleSave}
+            className="rounded-lg bg-primary px-4 py-2 text-sm font-medium text-white hover:opacity-90"
+          >
+            {t("save")}
+          </button>
+        </div>
+      </div>
+    </div>
   );
 }
 
@@ -144,24 +127,32 @@ function CookieRow({
   onChange,
 }: CookieRowProps) {
   return (
-    <HStack justify="space-between" align="start">
-      <Box flex="1">
-        <Text fontWeight="600">{title}</Text>
+    <div className="flex items-start justify-between gap-4">
+      <div className="flex-1">
+        <p className="font-semibold">{title}</p>
+        <p className="text-sm text-gray-500">{description}</p>
+      </div>
 
-        <Text fontSize="sm" color="gray.500">
-          {description}
-        </Text>
-      </Box>
-
-      <Switch.Root
-        checked={checked}
-        disabled={disabled}
-        onCheckedChange={onChange}
-      >
-        <Switch.HiddenInput />
-        <Switch.Control />
-        <Switch.Label />
-      </Switch.Root>
-    </HStack>
+      <label className="relative inline-flex shrink-0 items-center">
+        <input
+          type="checkbox"
+          checked={checked}
+          disabled={disabled}
+          onChange={onChange}
+          className="peer sr-only"
+        />
+        <div
+          className={`h-6 w-11 rounded-full transition-colors ${
+            checked ? "bg-primary" : "bg-gray-300"
+          } ${disabled ? "opacity-50" : "cursor-pointer"}`}
+        >
+          <div
+            className={`h-5 w-5 translate-y-0.5 rounded-full bg-white shadow transition-transform ${
+              checked ? "translate-x-[22px]" : "translate-x-0.5"
+            }`}
+          />
+        </div>
+      </label>
+    </div>
   );
 }

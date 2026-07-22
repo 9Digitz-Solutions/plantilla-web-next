@@ -71,18 +71,22 @@ export default async function LocaleLayout({
   const messages = (await import(`@/messages/${locale}.json`)).default;
 
   return (
-    <html lang={locale}>
-      <body className="bg-white text-black">
-        <NextIntlClientProvider locale={locale} messages={messages}>
-          <CookieProvider>
-            <Header />
-            <main className="min-h-screen">{children}</main>
-            <Footer />
-            <CookieBanner />
-            <CookiePreferencesModal />
-          </CookieProvider>
-        </NextIntlClientProvider>
-      </body>
-    </html>
+   <div lang={locale}>
+      <NextIntlClientProvider locale={locale} messages={messages}>
+        <CookieProvider>
+          <Header />
+
+
+          <main className="min-h-screen">
+            {children}
+          </main>
+
+          <Footer />
+
+          <CookieBanner />
+          <CookiePreferencesModal />
+        </CookieProvider>
+      </NextIntlClientProvider>
+    </div>
   );
 }

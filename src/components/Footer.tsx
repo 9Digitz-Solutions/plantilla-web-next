@@ -82,8 +82,19 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-          <p>PLANTILLA. Tots els drets reservats.</p>
-        </div>
+  <p>
+    PLANTILLA. Tots els drets reservats. Web development
+    {" "}
+    <a
+      href="https://bytcat.cat"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="transition-colors hover:text-white hover:underline"
+    >
+      BYTCAT
+    </a>
+  </p>
+</div>
       </div>
     </footer>
   );

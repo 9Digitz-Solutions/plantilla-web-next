@@ -1,9 +1,191 @@
 {
+  "meta": {
+    "t_home": "Metadata Title",
+    "d_home": "Metadata Desc"
+
+  },
+
   "home": {
     "title": "Títol placeholder",
     "description": "Descripció base"
   },
   "header": {
-    "header": "hola"
-  }
+    "header": "header d'exemple"
+  },
+
+  "avis": {
+  "title": "Avís legal",
+  "last_update": "Última actualització: juliol 2026",
+
+  "titol_1": "1. Informació general",
+  "text_1": "En compliment amb el deure d'informació establert a l'article 10 de la Llei 34/2002, d'11 de juliol, de Serveis de la Societat de la Informació i de Comerç Electrònic (LSSI-CE), s'informa que aquest lloc web és titularitat de POSAREMPRESA, amb CIF POSARCIF, i domicili social a POSARDOMICILI. POSARREGISTREMERCANTIL. El lloc web oficial és https://posardomini.com.",
+
+  "titol_2": "2. Activitat",
+  "text_2": "POSAREMPRESA es dedica a POSARDEDICACIO",
+
+  "titol_3": "3. Condicions d'ús",
+  "text_3": "L'accés i ús d'aquest lloc web atribueix la condició d'usuari i implica l'acceptació plena d'aquest avís legal. L'usuari es compromet a fer un ús adequat del contingut i serveis del lloc web, i a no emprar-los amb finalitats il·lícites o que puguin causar perjudici a POSAREMPRESA o a tercers.",
+
+  "titol_4": "4. Propietat intel·lectual i industrial",
+  "text_4": "Tots els continguts del lloc web, incloent textos, imatges, dissenys, logotips i codi font, estan protegits per drets de propietat intel·lectual i industrial. Tots els drets reservats a POSAREMPRESA. Queda prohibida la seva reproducció total o parcial sense autorització expressa.",
+
+  "titol_5": "5. Responsabilitat",
+  "text_5": "POSAREMPRESA adopta les mesures raonables per garantir el correcte funcionament del lloc web, però no garanteix la disponibilitat contínua ni la inexistència d'errors en els continguts, ni es fa responsable dels danys derivats d'interrupcions del servei, virus o altres elements que puguin afectar el sistema informàtic de l'usuari. POSAREMPRESA tampoc respon del contingut generat o publicat per tercers al lloc web, si escau.",
+
+  "titol_6": "6. Enllaços externs",
+  "text_6": "Aquest lloc web pot contenir enllaços a pàgines de tercers. POSAREMPRESA no assumeix cap responsabilitat sobre els continguts o polítiques d'aquests llocs externs, l'accés als quals es realitza sota la responsabilitat exclusiva de l'usuari.",
+
+  "titol_7": "7. Protecció de dades",
+  "text_7": "El tractament de les dades personals recollides a través d'aquest lloc web es regeix per la nostra Política de Privacitat. Per a qualsevol qüestió relativa a l'ús de cookies, consulta la nostra Política de Cookies.",
+
+  "titol_8": "8. Resolució de litigis en línia",
+  "text_8": "En cas de contractació de serveis com a consumidor, la Comissió Europea posa a disposició dels usuaris una plataforma de resolució de litigis en línia, accessible a https://ec.europa.eu/consumers/odr.",
+
+  "titol_9": "9. Legislació aplicable i modificacions",
+  "text_9": "Aquest avís legal es regeix íntegrament per la legislació espanyola. Qualsevol conflicte es sotmetrà als jutjats i tribunals corresponents. POSAREMPRESA es reserva el dret a modificar aquest avís legal en qualsevol moment per adaptar-lo a canvis normatius o de l'activitat del lloc web, per la qual cosa es recomana consultar-lo periòdicament.",
+
+  "titol_10": "10. Contacte",
+  "text_10": "Per a qualsevol consulta relacionada amb aquest avís legal, pots contactar amb nosaltres a info@posardomini.com."
+},
+
+"seguretat": {
+  "title": "Política de seguretat",
+  "last_update": "Última actualització: juliol 2026",
+
+  "titol_1": "1. Objectiu",
+  "text_1": "L'objectiu d'aquesta política és descriure les mesures de seguretat aplicades per POSAREMPRESA per protegir la informació tractada a través del seu lloc web.",
+
+  "titol_2": "2. Infraestructura",
+  "text_2": "El lloc web està allotjat en un servidor privat (VPS) gestionat directament per POSAREMPRESA i contractat amb un proveïdor extern de serveis d'infraestructura cloud.",
+
+  "titol_3": "3. Mesures de seguretat tècniques",
+  "text_3": "El lloc web utilitza connexió segura HTTPS per protegir la transmissió de dades. Addicionalment, s'apliquen mesures de configuració segura del servidor, actualitzacions periòdiques del sistema i control d'accés mitjançant credencials.",
+
+  "titol_4": "4. Tractament i emmagatzematge de dades",
+  "text_4": "Les dades rebudes a través del formulari de contacte (nom, correu electrònic i telèfon) es reben per correu electrònic, sistema que compta amb les seves pròpies mesures de seguretat. Les dades dels usuaris que consenten rebre comunicacions comercials s'emmagatzemen a la base de dades de la plataforma d'enviament de correu Listmonk, allotjada al mateix servidor gestionat per POSAREMPRESA, amb accés restringit. En tots dos casos, les dades es conserven només durant els terminis descrits a la Política de Privacitat, i l'usuari pot sol·licitar-ne la supressió en qualsevol moment.",
+
+  "titol_5": "5. Còpies de seguretat",
+  "text_5": "Es realitzen còpies de seguretat periòdiques dels sistemes i bases de dades, emmagatzemades de manera segura, amb l'objectiu de garantir la disponibilitat i recuperació de la informació en cas d'incidència.",
+
+  "titol_6": "6. Accés a la informació",
+  "text_6": "L'accés a la informació rebuda està restringit exclusivament al personal autoritzat de POSAREMPRESA.",
+
+  "titol_7": "7. Proveïdors externs",
+  "text_7": "El proveïdor d'infraestructura cloud actua, en la seva condició d'encarregat de tractament, sota contracte que garanteix la confidencialitat, integritat i seguretat de les dades tractades, d'acord amb l'article 28 RGPD.",
+
+  "titol_8": "8. Prevenció d'incidències",
+  "text_8": "S'apliquen mesures tècniques i organitzatives per prevenir accessos no autoritzats, pèrdua de dades o ús indegut de la informació.",
+
+  "titol_9": "9. Notificació de violacions de seguretat",
+  "text_9": "En cas de detectar-se una violació de la seguretat de les dades personals que comporti un risc per als drets i llibertats dels usuaris, POSAREMPRESA ho notificarà a l'Agència Espanyola de Protecció de Dades en el termini màxim de 72 hores des de tenir-ne coneixement, tal com estableix l'article 33 RGPD. Si el risc és elevat, també s'informarà directament els usuaris afectats, d'acord amb l'article 34 RGPD.",
+
+  "titol_10": "10. Limitacions de seguretat",
+  "text_10": "Tot i les mesures adoptades, cap sistema connectat a internet pot garantir una seguretat absoluta.",
+
+  "titol_11": "11. Contacte",
+  "text_11": "Per qualsevol qüestió relacionada amb la seguretat de la informació, pots contactar amb info@posardomini.com."
+},
+
+  "cookie_comp": {
+    "title": "Utilitzem cookies",
+    "description": "Aquest web utilitza cookies pròpies i de tercers per millorar l'experiència de navegació, analitzar l'ús del web i personalitzar el contingut. Pots configurar les teves preferències o acceptar-les totes.",
+    "policy": "Política de cookies",
+    "reject": "Rebutjar",
+    "configure": "Configurar",
+    "accept": "Acceptar totes",
+    "preferencesTitle": "Configuració de cookies",
+    "necessary": "Cookies necessàries",
+    "necessaryDescription": "Imprescindibles per al funcionament del web. No es poden desactivar.",
+    "preferences": "Cookies de preferències",
+    "preferencesDescription": "Permeten recordar les teves preferències (idioma, regió, etc.).",
+    "analytics": "Cookies analítiques",
+    "analyticsDescription": "Ens ajuden a entendre com utilitzes el web per millorar-lo.",
+    "marketing": "Cookies de màrqueting",
+    "marketingDescription": "S'usen per mostrar-te publicitat personalitzada i mesurar-ne l'efectivitat.",
+    "cancel": "Cancel·lar",
+    "save": "Desar preferències",
+    "settings": "Configuració de cookies"
+  },
+  
+  "cookies": {
+"title": "Política de cookies",
+"last_update": "Última actualització: juliol 2026",
+
+"titol_1": "1. Què són les cookies",
+"text_1": "Les cookies són petits arxius de text que els llocs web emmagatzemen al dispositiu de l'usuari quan els visita. Serveixen per recordar informació sobre la seva visita, com les preferències de navegació, i poden ser pròpies (gestionades directament per POSAREMPRESA) o de tercers (gestionades per altres entitats).",
+
+"titol_2": "2. Responsable",
+"text_2": "El responsable de l'ús de cookies en aquest lloc web és POSAREMPRESA, amb CIF POSARCIF i domicili a POSARDOMICILI. Per a qualsevol consulta, pots contactar a info@posardomini.com.",
+
+"titol_3": "3. Tipus de cookies que utilitzem",
+"text_3": "Aquest lloc web pot utilitzar els següents tipus de cookies: (a) Cookies tècniques o necessàries: imprescindibles pel funcionament bàsic de la web, com ara recordar el consentiment de cookies i mantenir les preferències de navegació necessàries per al correcte funcionament del lloc web. (b) Cookies de preferències: permeten recordar opcions de l'usuari, com ara les preferències de cookies i, si escau, les preferències relacionades amb l'idioma i la navegació. (c) Cookies analítiques: actualment POSAREMPRESA no utilitza cookies analítiques pròpies o de tercers per mesurar i analitzar l'ús de la web. La utilització de Google Search Console no implica, per si mateixa, la instal·lació de cookies analítiques als dispositius dels visitants del lloc web. (d) Cookies de màrqueting o publicitàries: actualment POSAREMPRESA no utilitza cookies de màrqueting o publicitàries.",
+
+"titol_4": "4. Cookies concretes utilitzades",
+"text_4": "Actualment, el lloc web pot utilitzar cookies pròpies necessàries per gestionar les preferències de consentiment de cookies de l'usuari i, si escau, les preferències de navegació. La identificació exacta de cada cookie, la seva finalitat, el seu tipus i la seva durada depenen de la implementació tècnica concreta del lloc web. La informació actualitzada sobre les cookies actives es pot consultar mitjançant el panell de configuració de cookies del lloc web. El lloc web també pot incorporar contingut de tercers mitjançant iframes, com ara Google Maps. Aquest servei pot establir cookies o realitzar altres operacions d'emmagatzematge al dispositiu de l'usuari d'acord amb les seves pròpies polítiques.",
+
+"titol_5": "5. Cookies de tercers",
+"text_5": "Aquest lloc web incorpora contingut de tercers mitjançant iframes de Google Maps per mostrar mapes i ubicacions. En carregar-se aquest contingut, Google pot establir cookies o utilitzar altres tecnologies d'emmagatzematge i tractament de dades d'acord amb les seves pròpies polítiques. Actualment, el lloc web no incorpora altres serveis de tercers destinats a l'analítica, la publicitat o el màrqueting. POSAREMPRESA no utilitza actualment Google Analytics, Meta Pixel ni altres eines equivalents de seguiment publicitari o analític.",
+
+"titol_6": "6. Base legal i consentiment",
+"text_6": "Les cookies tècniques i necessàries no requereixen consentiment previ, en tractar-se de cookies imprescindibles pel funcionament del lloc web (art. 22.2 LSSI-CE). La resta de cookies (analítiques, de preferències no essencials i de màrqueting) només s'instal·laran amb el consentiment previ, informat i explícit de l'usuari, que pot acceptar-les, rebutjar-les o configurar-les de manera granular mitjançant el panell de configuració de cookies disponible al lloc web. Pel que fa als continguts de tercers, com Google Maps, aquests poden estar subjectes a les tecnologies i polítiques pròpies del proveïdor corresponent.",
+
+"titol_7": "7. Com gestionar o retirar el consentiment",
+"text_7": "L'usuari pot modificar les seves preferències de cookies en qualsevol moment a través del panell de configuració accessible des del peu de pàgina del lloc web, o eliminar les cookies ja instal·lades des de la configuració del seu navegador. Retirar el consentiment no afectarà la licitud del tractament realitzat abans de la retirada.",
+
+"titol_8": "8. Conservació",
+"text_8": "Cada cookie té una durada pròpia, indicada a l'apartat 4 d'aquesta política. Un cop transcorregut aquest termini, la cookie deixa de ser activa i, si escau, es tornarà a sol·licitar el consentiment de l'usuari.",
+
+"titol_9": "9. Modificacions d'aquesta política",
+"text_9": "POSAREMPRESA es reserva el dret de modificar aquesta Política de Cookies per adaptar-la a canvis normatius o a modificacions en l'ús de cookies del lloc web. Es recomana consultar-la periòdicament."
+
+},
+
+"privacy": {
+  "title": "Política de privacitat",
+  "last_update": "Última actualització: juliol 2026",
+
+  "titol_1": "1. Responsable del tractament",
+  "text_1": "El responsable del tractament de les dades personals és POSAREMPRESA, amb CIF POSARCIF i domicili a POSARDOMICILI. Pots contactar amb nosaltres a través del correu electrònic info@posardomini.com.",
+
+  "titol_2": "2. Dades que recollim",
+  "text_2": "Nom i correu electrònic quan l'usuari omple el formulari de contacte. Addicionalment, correu electrònic (i, si escau, nom) quan l'usuari dona el seu consentiment exprés per rebre comunicacions comercials.",
+
+  "titol_3": "3. Finalitat del tractament",
+  "text_3": "Les dades del formulari de contacte es fan servir únicament per respondre consultes i gestionar la comunicació amb els usuaris. De manera independent i únicament si l'usuari hi dóna el seu consentiment exprés i separat, la seva adreça de correu electrònic es farà servir per enviar-li comunicacions comercials i publicitàries pròpies de POSAREMPRESA (newsletters, promocions, novetats) mitjançant la plataforma Listmonk.",
+
+  "titol_4": "4. Base legal",
+  "text_4": "El tractament de les dades del formulari de contacte es basa en el consentiment de l'usuari en enviar-lo voluntàriament (art. 6.1.a RGPD). L'enviament de comunicacions comercials per correu electrònic es basa igualment en el consentiment exprés, informat i separat de l'usuari (art. 6.1.a RGPD i art. 21 LSSI-CE), atorgat mitjançant una casella de verificació específica no marcada per defecte. Aquest consentiment es pot retirar en qualsevol moment, sense efectes retroactius, contactant a info@posardomini.com o fent servir l'enllaç de baixa inclòs a cada comunicació.",
+
+  "titol_5": "5. Conservació de les dades",
+  "text_5": "Les dades del formulari de contacte es conservaran mentre duri la gestió de la consulta i, un cop resolta, durant 6 mesos per atendre possibles responsabilitats. Les dades emprades per a l'enviament de comunicacions comercials es conservaran mentre l'usuari no retiri el seu consentiment o fins que finalitzi la relació amb POSAREMPRESA, moment en què seran suprimides o anonimitzades.",
+  
+  "titol_6": "6. Destinataris i encarregats del tractament",
+  "text_6": "No es cediran dades personals a tercers, excepte obligació legal. Per a la prestació de determinats serveis, el responsable del tractament compta amb proveïdors que actuen com a encarregats del tractament i que poden accedir a les dades únicament per prestar els serveis contractats, sota les corresponents mesures de seguretat i els contractes exigits per la normativa de protecció de dades. Entre aquests proveïdors es poden trobar serveis d'allotjament, infraestructura, enviament de correu electrònic i gestió tècnica dels formularis de contacte.",
+
+  "titol_6_1": "6.1. Gestió tècnica dels formularis de contacte",
+
+  "text_6_1": "Per a la gestió tècnica dels formularis de contacte, el responsable del tractament utilitza els serveis de BYTCAT DIGITAL SOLUTIONS SL, que actua com a encarregat del tractament d'acord amb l'article 28 del Reglament (UE) 2016/679 (RGPD). Les dades es processen exclusivament amb la finalitat de gestionar l'enviament de les consultes i garantir el correcte funcionament tècnic del servei. BYTCAT no utilitza aquestes dades per a finalitats pròpies ni les comunica a tercers, excepte obligació legal.",
+
+  "text_6_2": "Pots obtenir més informació sobre BYTCAT DIGITAL SOLUTIONS SL, les seves polítiques de privacitat, els seus serveis tecnològics i les dades identificatives de l'empresa a través dels enllaços oficials següents:",
+
+  "titol_7": "7. Conseqüències de no facilitar les dades",
+  "text_7": "La indicació de les dades sol·licitades al formulari és necessària per poder atendre la consulta. En cas de no facilitar-les, no serà possible gestionar-la.",
+
+  "titol_8": "8. Drets dels usuaris",
+  "text_8": "Els usuaris poden exercir en qualsevol moment els drets d'accés, rectificació, supressió, limitació, portabilitat i oposició al tractament, contactant a info@posardomini.com. POSAREMPRESA respondrà a la sol·licitud en el termini màxim d'un mes. Així mateix, si l'usuari considera que el tractament de les seves dades no s'ajusta a la normativa vigent, té dret a presentar una reclamació davant l'Agència Espanyola de Protecció de Dades (www.aepd.es).",
+
+  "titol_9": "9. Seguretat",
+  "text_9": "S'apliquen mesures tècniques i organitzatives adequades per garantir la seguretat de les dades personals i evitar-ne l'alteració, pèrdua, tractament o accés no autoritzat.",
+
+  "titol_10": "10. Cookies i analítica",
+  "text_10": "Actualment aquesta web no utilitza cookies de seguiment ni eines d'analítica. En cas d'incorporar-les en el futur, aquesta política serà actualitzada i s'informarà a través del corresponent avís de cookies."
+},
+
+"legal": {
+  "title": "Quina política desitges llegir?",
+  "subtitle": "Ep! Aquesta pàgina se suposa que no existeix! Entenem que navegant has acabat naufragant a aquí... Si el que busques són polítiques, selecciona la que tenies intenció de llegir.",
+  "privacy": "Política de Privacitat",
+  "legal_notice": "Avís Legal",
+  "security": "Política de Seguretat"
+}
 }

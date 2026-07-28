@@ -1,0 +1,76 @@
+///PRIMERS PASSOS PER COMENÇAR UNA WEB (NOMÉS PRIMER DIA)
+
+1. Obrir al Vscode la carpeta de GitHub i clonar-hi un repositori amb "git clone https://enllaçalrepositori.com"
+2. Obrir la carpeta del repositori clonat (File->OpenFolder)
+3. Obrir Terminal i assignar carpeta al repositori "git remote set-url origin https://enllaçalrepositori.com" i despres fer "git remote -v" per comprovar si surt el link correcte
+4. Enviar un primer comit "git push origin main" i en principi ja estem configurats
+5. Al Terminal encara "npm i" per instal·lar totes les dependències de next.js i se acabó
+6. Opcional però, per les banderes dels països, fes "npm install flag-icons"
+6. "npm run dev" per veure la web en localhost
+
+///CONEIX L'ENTORN
+
+Els de marqueting ens mourem per poques carpetes, si no surt en aquest llistat no cal tocar-la, però cal conèixer les que sí toquem:
+
+    /app -> s'hi allotja el projecte web, les connexions a les altres pàgines, el favicon, els estils globals, el sitemap i el 404 
+    /app/[locale] -> trobarem la pàgina principal (page.tsx) i les connexions a la resta de pàgines (no les pàgines en si), el nom de la URL de cadascuna i les metadades
+    
+    /i18n -> un sol arxiu routing.ts on hi haurà les traduccions de cada url, quants més idiomes i més pàgines, més llarg serà l'arxiu 
+
+    /messages -> les traduccions de la pàgina, separades per idioma
+
+    /public -> s'hi guarda tot el material visual i de marca
+    /public/icons -> icones, svg i similars
+    /public/img -> fotografies
+    /public/logos -> identitat de marca de la empresa
+
+    /src -> s'hi guarda tot el codi que podem tocar per canviar la web, excepte la landing page que ja la hem vista abans
+    /src/components -> peces que es repetiran a la web més d'un cop, i que invocarem segons convingui. Header, footer, carroussels, hero, formularis... per no repetir processos
+    /src/screens -> les pàgines de la nostra web, sempre que en creem una de nova (carpeta) aquí també s'ha de fer a /[locale] o no apareixerà a la web
+
+
+///IMPORTANT NO OBLIDAR
+
+Commits:
+    - Sempre que s'entri a tocar codi s'ha de mirar a baix a la dreta a veure si hi ha algun commit a descarregar (es veurà una fletxa que baixa amb un número superior a zero), i clicar per actualitzar el codi
+    - Sempre que s'acabi de tocar el codi, o entre mig per seguretat, s'han de fer commits acompanyats d'un títol explicatiu senzill
+
+Creació d'una nova pàgina:
+    - Si es crea carpeta a /screens (exemple) /screens/coneix-la-empresa s'ha de crear també a /[locale]/coneix-la-empresa
+    - Important no utilitzar MAJÚSCULES, ni caràcters especials _/()´´`` i sense espais, tot-separat-per-guions, o sino petarà tot
+    - Dins de /screens/coneix-la-empresa tindrem un page.tsx on estarà tot el codi de la pàgina, mentres que a /[locale]/coneix-la-empresa tindrem un layout amb les metadades i un page.tsx que importarà el page.tsx de /screens. Sobretot canviar la ruta de importació o totes les pàgines seran idèntiques
+    - Al page.tsx de /screens la funció principal es dirà "export default function nomdelapagina" també en minúscules, sense espais ni caràcters especials
+
+Canviar informació genèrica:
+    - Substituir posardomini.com pel domini real i info@posardomini.com pel correu de contacte
+    - Substituir psoarempresa per nom fiscal de la empresa (polítiques)
+    - Substituir posarcif pel número d'identitat fiscal
+    - Substituir posarfoto.jpg per una imatge per portada a xarxes (quan reenvies el link)
+    - Substituir posarregistremercantil per data registre i numero de registre
+    - Substituir posardedicacio per l'activitat a la que es dedica la empresa
+    - Substituir posardomicili per l'adreça fiscal completa
+
+Altres:
+    - A /app/globals.css s'hi podran tocar els colors generals de la web, com el primary o el secondary, només canviant el codi HEX
+    - Al layout.tsx de /app hi ha per afegir o canviar la tipografia general de la web (en aquest cas Libre Franklin de Google Fonts)
+    - Si es posen nous idiomes o es treuen, s'ha d'actualitzar tots els locales, totes les metadades i afegir-ho a routing.ts i al /types/language
+    - Si es fan servir imatges d'estoc o contingut extern, s'ha d'afegir el remotePattern a next.config.ts o petarà per seguretat
+
+                    import { NextConfig } from 'next';
+                    import createNextIntlPlugin from 'next-intl/plugin';
+
+                    const withNextIntl = createNextIntlPlugin('./i18n.ts');
+
+                    const nextConfig: NextConfig = {
+                    images: {
+                        remotePatterns: [
+                        {
+                            protocol: 'https',
+                            hostname: 'images.pexels.com'
+                        }
+                        
+                        ]
+                    }
+                    };
+
+                    export default withNextIntl(nextConfig);

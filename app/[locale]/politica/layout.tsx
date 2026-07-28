@@ -38,7 +38,7 @@ const path = "/politica";
     description: t("d_politica"),
     images: [
       {
-        url: "/POSAR FOTO XARXES.jpg",
+        url: "/posarfoto.jpg",
         width: 1200,
         height: 630,
         alt: t("t_politica"),
@@ -50,7 +50,7 @@ const path = "/politica";
     card: "summary_large_image",
     title: t("t_politica"),
     description: t("d_politica"),
-    images: ["/POSAR FOTO XARXES.jpg"],
+    images: ["/posarfoto.jpg"],
   },
   };
 }

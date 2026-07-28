@@ -67,6 +67,85 @@ export default function privacitat() {
           </p>
         </section>
 
+        {/* SECTION 6 */}
+        <section className="mb-10">
+          <h2 className="text-2xl font-semibold mb-3">
+            {t('titol_6')}
+          </h2>
+          <p className="text-secondary/80 leading-relaxed">
+            {t('text_6')}
+          </p>
+        </section>
+
+        {/* SECTION 6_1 */}
+        <section className="mb-10">
+          <h2 className="text-2xl font-regular mb-3">
+            {t('titol_6_1')}
+          </h2>
+          <p className="text-secondary/80 leading-relaxed">
+            {t('text_6_1')}
+          </p>
+          <p className="text-secondary/80 leading-relaxed">
+            {t('text_6_2')}
+          </p>
+           <a className="text-blue-900 underline leading-relaxed"
+           href='https://bytcat.cat/ca'>
+            https://bytcat.cat
+          </a>
+          <a className="text-blue-900 ml-4  underline leading-relaxed"
+           href='https://bytcat.cat/ca/politica'>
+            https://bytcat.cat/politica
+          </a>
+          <a className="text-blue-900 ml-4  underline leading-relaxed"
+           href='https://bytcat.cat/ca/serveis'>
+            https://bytcat.cat/serveis
+          </a>
+          <a className="text-blue-900 ml-4  underline leading-relaxed"
+           href='https://bytcat.cat/ca/solucions'>
+            https://bytcat.cat/solucions
+          </a>
+        </section>
+
+        {/* SECTION 7 */}
+        <section className="mb-10">
+          <h2 className="text-2xl font-semibold mb-3">
+            {t('titol_7')}
+          </h2>
+          <p className="text-secondary/80 leading-relaxed">
+            {t('text_7')}
+          </p>
+        </section>
+
+        {/* SECTION 8 */}
+        <section className="mb-10">
+          <h2 className="text-2xl font-semibold mb-3">
+            {t('titol_8')}
+          </h2>
+          <p className="text-secondary/80 leading-relaxed">
+            {t('text_8')}
+          </p>
+        </section>
+
+        {/* SECTION 9 */}
+        <section className="mb-10">
+          <h2 className="text-2xl font-semibold mb-3">
+            {t('titol_9')}
+          </h2>
+          <p className="text-secondary/80 leading-relaxed">
+            {t('text_9')}
+          </p>
+        </section>
+
+        {/* SECTION 10 */}
+        <section className="mb-10">
+          <h2 className="text-2xl font-semibold mb-3">
+            {t('titol_10')}
+          </h2>
+          <p className="text-secondary/80 leading-relaxed">
+            {t('text_10')}
+          </p>
+        </section>
+
       </div>
     </main>
   );

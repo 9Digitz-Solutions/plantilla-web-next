@@ -38,7 +38,7 @@ const path = "/contact";
     description: t("d_contacte"),
     images: [
       {
-        url: "/POSAR FOTO XARXES.jpg",
+        url: "/posarfoto.jpg",
         width: 1200,
         height: 630,
         alt: t("t_contacte"),
@@ -50,7 +50,7 @@ const path = "/contact";
     card: "summary_large_image",
     title: t("t_contacte"),
     description: t("d_contacte"),
-    images: ["/POSAR FOTO XARXES.jpg"],
+    images: ["/posarfoto.jpg"],
   },
   };
 }

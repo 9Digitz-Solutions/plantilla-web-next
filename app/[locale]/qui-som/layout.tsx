@@ -38,7 +38,7 @@ const path = "/qui-som";
     description: t("d_quisom"),
     images: [
       {
-        url: "/POSAR FOTO XARXES.jpg",
+        url: "/posarfoto.jpg",
         width: 1200,
         height: 630,
         alt: t("t_quisom"),
@@ -50,7 +50,7 @@ const path = "/qui-som";
     card: "summary_large_image",
     title: t("t_quisom"),
     description: t("d_quisom"),
-    images: ["/POSAR FOTO XARXES.jpg"],
+    images: ["/posarfoto.jpg"],
   },
   };
 }

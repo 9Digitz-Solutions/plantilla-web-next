@@ -46,7 +46,7 @@ export async function generateMetadata({
     description: t("d_home"),
     images: [
       {
-        url: "/IMATGE PER XARXES.jpg",
+        url: "/posarfoto.jpg",
         width: 1200,
         height: 630,
         alt: t("t_home"),
@@ -58,7 +58,7 @@ export async function generateMetadata({
     card: "summary_large_image",
     title: t("t_home"),
     description: t("d_home"),
-    images: ["/IMATGE PER XARXES.jpg"],
+    images: ["/posarfoto.jpg"],
   },
 };
 }

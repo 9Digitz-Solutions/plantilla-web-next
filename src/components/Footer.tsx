@@ -11,7 +11,7 @@ export default function Footer() {
           <div className="space-y-4">
             <div className="flex items-center space-x-2">
               <Building2 className="h-8 w-8" />
-              <span className="font-lora text-2xl font-bold">HOMELLAR</span>
+              <span className="font-lora text-2xl font-bold">PLANTILLA</span>
             </div>
             <p className="text-gray-300 leading-relaxed">
               La teva immobiliària de confiança. Trobem la casa dels teus somnis amb professionalitat i dedicació.
@@ -75,14 +75,14 @@ export default function Footer() {
               </div>
               <div className="flex items-center space-x-3">
                 <Mail className="h-5 w-5 flex-shrink-0" />
-                <span className="text-gray-300">info@homellar.cat</span>
+                <span className="text-gray-300">info@PLANTILLA.cat</span>
               </div>
             </div>
           </div>
         </div>
 
         <div className="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
-          <p>HOMELLAR. Tots els drets reservats.</p>
+          <p>PLANTILLA. Tots els drets reservats.</p>
         </div>
       </div>
     </footer>

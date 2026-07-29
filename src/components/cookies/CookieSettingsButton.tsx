@@ -10,7 +10,7 @@ interface CookieSettingsButtonProps {
 export default function CookieSettingsButton({
   className = "",
 }: CookieSettingsButtonProps) {
-  const t = useTranslations("cookies");
+  const t = useTranslations("cookie_comp");
   const { openPreferences } = useCookieConsent();
 
   return (

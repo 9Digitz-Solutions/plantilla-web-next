@@ -7,7 +7,7 @@ import { useCookieConsent } from "./CookieProvider";
 import { CookiePreferences } from "./cookieTypes";
 
 export default function CookiePreferencesModal() {
-  const t = useTranslations("cookies");
+  const t = useTranslations("cookie_comp");
 
   const {
     preferences,

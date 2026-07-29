@@ -31,7 +31,7 @@ const bannerVariants: Variants = {
 };
 
 export default function CookieBanner() {
-  const t = useTranslations("cookies");
+  const t = useTranslations("cookie_comp");
 
   const {
     hasConsent,

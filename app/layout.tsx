@@ -2,23 +2,22 @@ import './globals.css';
 
 import { ReactNode } from 'react';
 import { Libre_Franklin } from 'next/font/google';
+import { getLocale } from "next-intl/server";
 
 const libreFranklin = Libre_Franklin({
-  subsets: ['latin'],
-  variable: '--font-primary',
-  display: 'swap',
+subsets: ['latin'],
+display: 'swap',
 });
 
-export default function RootLayout({
-  children,
+export default async function RootLayout({
+children,
 }: {
-  children: ReactNode;
+children: ReactNode;
 }) {
-  return (
-    <html>
-      <body className={libreFranklin.variable}>
-        {children}
-      </body>
-    </html>
-  );
+  const locale = await getLocale();
+return ( 
+<html lang={locale}> 
+  <body className={libreFranklin.className}>{children} </body> 
+</html>
+);
 }

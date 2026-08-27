@@ -6,7 +6,8 @@
 4. Enviar un primer comit "git push origin main" i en principi ja estem configurats
 5. Al Terminal encara "npm i" per instal·lar totes les dependències de next.js i se acabó
 6. Opcional però, per les banderes dels països, fes "npm install flag-icons"
-6. "npm run dev" per veure la web en localhost
+7. També fer npm i @chakra-ui/react @emotion/react
+8. "npm run dev" per veure la web en localhost
 
 ///CONEIX L'ENTORN
 

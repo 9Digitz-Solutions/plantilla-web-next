@@ -44,7 +44,7 @@ Creació d'una nova pàgina:
 
 Canviar informació genèrica:
     - Substituir posardomini.com pel domini real i info@posardomini.com pel correu de contacte
-    - Substituir psoarempresa per nom fiscal de la empresa (polítiques)
+    - Substituir posarempresa per nom fiscal de la empresa (polítiques)
     - Substituir posarcif pel número d'identitat fiscal
     - Substituir posarfoto.jpg per una imatge per portada a xarxes (quan reenvies el link)
     - Substituir posarregistremercantil per data registre i numero de registre

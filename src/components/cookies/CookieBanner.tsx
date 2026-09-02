@@ -74,7 +74,7 @@ export default function CookieBanner() {
                 <p className="text-sm leading-relaxed text-neutral-600">
                   {t("description")}{" "}
                   <Link
-                    href="/politica-cookies"
+                    href="/politica/cookies"
                     className="font-medium underline underline-offset-4 hover:text-black transition-colors"
                   >
                     {t("policy")}

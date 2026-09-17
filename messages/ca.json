@@ -5,6 +5,27 @@
 
   },
 
+ "error": {
+    "error_label": "Error",
+    "error_title": "No s'ha pogut carregar la pàgina",
+    "error_description": "S'ha produït un error inesperat. Torna-ho a provar.",
+    "error_retry": "Tornar a provar"
+  },
+
+"schema": {
+    "bread_home": "Inici",
+    "home_description": "Descripció de la pàgina d'inici",
+
+    "about_tit": "Qui som",
+    "about_desc": "Descripció de la pàgina qui som",
+
+    "services": "Serveis",
+    "services_description": "Descripció de la pàgina de serveis",
+    
+    "contact": "Contacte",
+    "contact_description": "Descripció de la pàgina de contacte"
+},
+
   "home": {
     "title": "Títol placeholder",
     "description": "Descripció base"

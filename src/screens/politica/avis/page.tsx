@@ -67,6 +67,36 @@ export default function avis() {
           </p>
         </section>
 
+         {/* SECTION 6 */}
+        <section className="mb-10">
+          <h2 className="text-2xl font-semibold mb-3">
+            {t('titol_6')}
+          </h2>
+          <p className="text-secondary/80 leading-relaxed">
+            {t('text_6')}
+          </p>
+        </section>
+        
+        {/* SECTION 7 */}
+        <section className="mb-10">
+          <h2 className="text-2xl font-semibold mb-3">
+            {t('titol_7')}
+          </h2>
+          <p className="text-secondary/80 leading-relaxed">
+            {t('text_7')}
+          </p>
+        </section>
+
+        {/* SECTION 8 */}
+        <section className="mb-10">
+          <h2 className="text-2xl font-semibold mb-3">
+            {t('titol_8')}
+          </h2>
+          <p className="text-secondary/80 leading-relaxed">
+            {t('text_8')}
+          </p>
+        </section>
+
       </div>
     </main>
   );

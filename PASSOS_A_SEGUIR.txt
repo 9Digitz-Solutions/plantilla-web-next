@@ -43,6 +43,7 @@ Creació d'una nova pàgina:
     - Al page.tsx de /screens la funció principal es dirà "export default function nomdelapagina" també en minúscules, sense espais ni caràcters especials
 
 Canviar informació genèrica:
+    - Entrar a /config/site.ts i omplir les dades de la empresa
     - Substituir posardomini.com pel domini real i info@posardomini.com pel correu de contacte
     - Substituir posarempresa per nom fiscal de la empresa (polítiques)
     - Substituir posarcif pel número d'identitat fiscal

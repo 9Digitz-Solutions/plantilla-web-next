@@ -1,3 +1,4 @@
+
 import { NextIntlClientProvider } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import { ReactNode } from "react";
@@ -7,6 +8,7 @@ import Footer from "@/src/components/Footer";
 import { CookieProvider } from "@/src/components/cookies/CookieProvider";
 import CookiePreferencesModal from "@/src/components/cookies/CookiePreferencesModal";
 import CookieBanner from "@/src/components/cookies/CookieBanner";
+import FloatingActions from "@/src/components/FloatingActions";
 import { site } from "@/src/config/site";
 
 type Props = {
@@ -54,7 +56,7 @@ export async function generateMetadata({
       ),
       images: [
         {
-          url: "/posarfoto.jpg",
+          url: site.image,
           width: 1200,
           height: 630,
           alt: t("t_home"),
@@ -66,7 +68,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: t("t_home"),
       description: t("d_home"),
-      images: ["/posarfoto.jpg"],
+      images: [site.image],
     },
   };
 }
@@ -83,6 +85,7 @@ export default async function LocaleLayout({
       <NextIntlClientProvider locale={locale} messages={messages}>
         <CookieProvider>
           <Header />
+          <FloatingActions />
 
           <main className="min-h-screen">
             {children}

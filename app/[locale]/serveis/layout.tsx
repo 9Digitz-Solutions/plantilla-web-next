@@ -1,3 +1,4 @@
+
 import { ReactNode } from "react";
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
@@ -50,6 +51,8 @@ export async function generateMetadata({
   };
 
   return {
+    metadataBase: new URL(site.url),
+
     title: t("t_serveis"),
     description: t("d_serveis"),
 
@@ -69,7 +72,7 @@ export async function generateMetadata({
       ),
       images: [
         {
-          url: "/posarfoto.jpg",
+          url: site.image,
           width: 1200,
           height: 630,
           alt: t("t_serveis"),
@@ -81,7 +84,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: t("t_serveis"),
       description: t("d_serveis"),
-      images: ["/posarfoto.jpg"],
+      images: [site.image],
     },
   };
 }

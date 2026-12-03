@@ -19,7 +19,7 @@ export async function generateMetadata({
     namespace: "meta",
   });
 
-  const path = "/politica";
+  const path = "/politica/seguretat";
 
   const localizedPath = getPathname({
     locale,
@@ -50,6 +50,8 @@ export async function generateMetadata({
   };
 
   return {
+    metadataBase: new URL(site.url),
+
     title: t("t_politica"),
     description: t("d_politica"),
 
@@ -69,7 +71,7 @@ export async function generateMetadata({
       ),
       images: [
         {
-          url: "/posarfoto.jpg",
+          url: site.image,
           width: 1200,
           height: 630,
           alt: t("t_politica"),
@@ -81,7 +83,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: t("t_politica"),
       description: t("d_politica"),
-      images: ["/posarfoto.jpg"],
+      images: [site.image],
     },
   };
 }

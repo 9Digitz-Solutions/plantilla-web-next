@@ -8,7 +8,6 @@ import Footer from "@/src/components/Footer";
 import { CookieProvider } from "@/src/components/cookies/CookieProvider";
 import CookiePreferencesModal from "@/src/components/cookies/CookiePreferencesModal";
 import CookieBanner from "@/src/components/cookies/CookieBanner";
-import FloatingActions from "@/src/components/FloatingActions";
 import { site } from "@/src/config/site";
 
 type Props = {
@@ -85,7 +84,6 @@ export default async function LocaleLayout({
       <NextIntlClientProvider locale={locale} messages={messages}>
         <CookieProvider>
           <Header />
-          <FloatingActions />
 
           <main className="min-h-screen">
             {children}

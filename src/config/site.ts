@@ -3,7 +3,6 @@ export const site = {
   url: "https://posardomini.com",
   logo: "/logos/logo.png",
   image: "/images/og-caca.jpg",
-  description: "Descripció base",
 
   businessType: "Organization",
 

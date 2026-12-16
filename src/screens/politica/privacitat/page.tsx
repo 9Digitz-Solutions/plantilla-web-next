@@ -1,152 +1,145 @@
-import { useTranslations } from 'next-intl';
 
-export default function privacitat() {
-  const t = useTranslations('privacy');
+"use client";
+
+import { useTranslations } from "next-intl";
+import { site } from "@/src/config/site";
+
+export default function InfoUsuari() {
+  const t = useTranslations("privacy");
 
   return (
-    <main className="min-h-screen bg-background text-foreground">
-      <div className="mx-auto max-w-4xl px-6 py-20">
-        
-        {/* HEADER */}
-        <header className="mb-12">
-          <h1 className="text-4xl font-bold tracking-tight">
-            {t('title')}
-          </h1>
-          <p className="mt-4 text-base text-secondary/70">
-            {t('last_update')}
-          </p>
-        </header>
+  <main className="min-h-screen bg-background text-foreground">
+     <div className="mx-auto max-w-4xl px-6 py-20">
+  
 
-        {/* SECTION 1 */}
-        <section className="mb-10">
-          <h2 className="text-2xl font-semibold mb-3">
-            {t('titol_1')}
-          </h2>
-          <p className="text-secondary/80 leading-relaxed">
-            {t('text_1')}
-          </p>
-        </section>
+    <section className="space-y-8 mb-12">
+      <h1 className="font-primary text-2xl font-medium uppercase">
+        {t("info_tit")}
+      </h1>
 
-        {/* SECTION 2 */}
-        <section className="mb-10">
-          <h2 className="text-2xl font-semibold mb-3">
-            {t('titol_2')}
-          </h2>
-          <p className="text-secondary/80 leading-relaxed">
-            {t('text_2')}
+      <div className="space-y-8">
+        <article className="space-y-3">
+          <h3 className="font-primary text-lg font-medium">
+            {t("info_q1")}
+          </h3>
+          <p>
+            {t("info_a1", { company: site.legalName })}
           </p>
-        </section>
+        </article>
 
-        {/* SECTION 3 */}
-        <section className="mb-10">
-          <h2 className="text-2xl font-semibold mb-3">
-            {t('titol_3')}
-          </h2>
-          <p className="text-secondary/80 leading-relaxed">
-            {t('text_3')}
-          </p>
-        </section>
+        <article className="space-y-3">
+          <h3 className="font-primary text-lg font-medium">
+            {t("info_q2")}
+          </h3>
+          <p>{t("info_a2")}</p>
+          <ul className="list-disc space-y-2 pl-6">
+            <li>{t("info_a2_item1")}</li>
+          </ul>
+        </article>
 
-        {/* SECTION 4 */}
-        <section className="mb-10">
-          <h2 className="text-2xl font-semibold mb-3">
-            {t('titol_4')}
-          </h2>
-          <p className="text-secondary/80 leading-relaxed">
-            {t('text_4')}
-          </p>
-        </section>
+        <article className="space-y-3">
+          <h3 className="font-primary text-lg font-medium">
+            {t("info_q3")}
+          </h3>
+          <p>{t("info_a3")}</p>
+        </article>
 
-        {/* SECTION 5 */}
-        <section className="mb-10">
-          <h2 className="text-2xl font-semibold mb-3">
-            {t('titol_5')}
-          </h2>
-          <p className="text-secondary/80 leading-relaxed">
-            {t('text_5')}
+        <article className="space-y-3">
+          <h3 className="font-primary text-lg font-medium">
+            {t("info_q4")}
+          </h3>
+          <p>
+            {t("info_a4", { company: site.legalName })}
           </p>
-        </section>
+        </article>
 
-        {/* SECTION 6 */}
-        <section className="mb-10">
-          <h2 className="text-2xl font-semibold mb-3">
-            {t('titol_6')}
-          </h2>
-          <p className="text-secondary/80 leading-relaxed">
-            {t('text_6')}
-          </p>
-        </section>
+        {/* Drets de l'usuari */}
+        <article className="space-y-3">
+          <h3 className="font-primary text-lg font-medium">
+            {t("drets_tit")}
+          </h3>
 
-        {/* SECTION 6_1 */}
-        <section className="mb-10">
-          <h2 className="text-2xl font-regular mb-3">
-            {t('titol_6_1')}
-          </h2>
-          <p className="text-secondary/80 leading-relaxed">
-            {t('text_6_1')}
-          </p>
-          <p className="text-secondary/80 leading-relaxed">
-            {t('text_6_2')}
-          </p>
-           <a className="text-blue-900 underline leading-relaxed"
-           href='https://bytcat.cat/ca'>
-            https://bytcat.cat
-          </a>
-          <a className="text-blue-900 ml-4  underline leading-relaxed"
-           href='https://bytcat.cat/ca/politica'>
-            https://bytcat.cat/politica
-          </a>
-          <a className="text-blue-900 ml-4  underline leading-relaxed"
-           href='https://bytcat.cat/ca/serveis'>
-            https://bytcat.cat/serveis
-          </a>
-          <a className="text-blue-900 ml-4  underline leading-relaxed"
-           href='https://bytcat.cat/ca/solucions'>
-            https://bytcat.cat/solucions
-          </a>
-        </section>
+          <p>{t("drets_intro")}</p>
 
-        {/* SECTION 7 */}
-        <section className="mb-10">
-          <h2 className="text-2xl font-semibold mb-3">
-            {t('titol_7')}
-          </h2>
-          <p className="text-secondary/80 leading-relaxed">
-            {t('text_7')}
-          </p>
-        </section>
+          <ul className="list-disc space-y-2 pl-6">
+            <li>{t("drets_1")}</li>
+            <li>{t("drets_2")}</li>
+            <li>{t("drets_3")}</li>
+          </ul>
+        </article>
 
-        {/* SECTION 8 */}
-        <section className="mb-10">
-          <h2 className="text-2xl font-semibold mb-3">
-            {t('titol_8')}
-          </h2>
-          <p className="text-secondary/80 leading-relaxed">
-            {t('text_8')}
-          </p>
-        </section>
+        {/* Contacte per exercir els drets */}
+        <article className="space-y-3">
+          <h3 className="font-primary text-lg font-medium">
+            {t("drets_contacte_tit")}
+          </h3>
 
-        {/* SECTION 9 */}
-        <section className="mb-10">
-          <h2 className="text-2xl font-semibold mb-3">
-            {t('titol_9')}
-          </h2>
-          <p className="text-secondary/80 leading-relaxed">
-            {t('text_9')}
+          <p>
+            {t("drets_contacte", {
+              company: site.legalName,
+              address: `${site.address.streetAddress}, ${site.address.postalCode} ${site.address.addressLocality} (${site.address.addressRegion})`,
+              email: site.contact.email,
+            })}
           </p>
-        </section>
-
-        {/* SECTION 10 */}
-        <section className="mb-10">
-          <h2 className="text-2xl font-semibold mb-3">
-            {t('titol_10')}
-          </h2>
-          <p className="text-secondary/80 leading-relaxed">
-            {t('text_10')}
-          </p>
-        </section>
-
+        </article>
       </div>
-    </main>
+    </section>
+
+    <section className="space-y-8 mb-12">
+  <h2 className="font-primary text-2xl font-medium uppercase">
+    {t("obligatori_tit")}
+  </h2>
+
+  <div className="space-y-4">
+    <p>
+      {t("obligatori_p1", {
+        company: site.legalName,
+      })}
+    </p>
+
+    <p>
+      {t("obligatori_p2", {
+        company: site.legalName,
+      })}
+    </p>
+  </div>
+    </section>
+
+    <section className="space-y-8">
+  <h2 className="font-primary text-2xl font-medium uppercase">
+    {t("seguretat_tit")}
+  </h2>
+
+  <div className="space-y-4">
+    <p>
+      {t("seguretat_p1", {
+        company: site.legalName,
+      })}
+    </p>
+
+    <p>
+      {t("seguretat_p2", {
+        company: site.legalName,
+      })}
+    </p>
+
+    <p>
+      {t("seguretat_p3", {
+        company: site.legalName,
+        address: `${site.address.streetAddress}, ${site.address.postalCode} ${site.address.addressLocality} (${site.address.addressRegion})`,
+        email: site.contact.email,
+      })}
+    </p>
+
+    <p>
+      {t("seguretat_version", {
+        version: site.legal.versionDate,
+      })}
+    </p>
+  </div>
+    </section>
+
+    </div>
+  </main>
   );
 }

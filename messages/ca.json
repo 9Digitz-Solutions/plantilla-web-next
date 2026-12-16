@@ -34,40 +34,51 @@
     "header": "header d'exemple"
   },
 
+
   "avis": {
-  "title": "Avís legal",
-  "last_update": "Última actualització: juliol 2026",
-
-  "titol_1": "1. Informació general",
-  "text_1": "En compliment amb el deure d'informació establert a l'article 10 de la Llei 34/2002, d'11 de juliol, de Serveis de la Societat de la Informació i de Comerç Electrònic (LSSI-CE), s'informa que aquest lloc web és titularitat de POSAREMPRESA, amb CIF POSARCIF, i domicili social a POSARDOMICILI. POSARREGISTREMERCANTIL. El lloc web oficial és https://posardomini.com.",
-
-  "titol_2": "2. Activitat",
-  "text_2": "POSAREMPRESA es dedica a POSARDEDICACIO",
-
-  "titol_3": "3. Condicions d'ús",
-  "text_3": "L'accés i ús d'aquest lloc web atribueix la condició d'usuari i implica l'acceptació plena d'aquest avís legal. L'usuari es compromet a fer un ús adequat del contingut i serveis del lloc web, i a no emprar-los amb finalitats il·lícites o que puguin causar perjudici a POSAREMPRESA o a tercers.",
-
-  "titol_4": "4. Propietat intel·lectual i industrial",
-  "text_4": "Tots els continguts del lloc web, incloent textos, imatges, dissenys, logotips i codi font, estan protegits per drets de propietat intel·lectual i industrial. Tots els drets reservats a POSAREMPRESA. Queda prohibida la seva reproducció total o parcial sense autorització expressa.",
-
-  "titol_5": "5. Responsabilitat",
-  "text_5": "POSAREMPRESA adopta les mesures raonables per garantir el correcte funcionament del lloc web, però no garanteix la disponibilitat contínua ni la inexistència d'errors en els continguts, ni es fa responsable dels danys derivats d'interrupcions del servei, virus o altres elements que puguin afectar el sistema informàtic de l'usuari. POSAREMPRESA tampoc respon del contingut generat o publicat per tercers al lloc web, si escau.",
-
-  "titol_6": "6. Enllaços externs",
-  "text_6": "Aquest lloc web pot contenir enllaços a pàgines de tercers. POSAREMPRESA no assumeix cap responsabilitat sobre els continguts o polítiques d'aquests llocs externs, l'accés als quals es realitza sota la responsabilitat exclusiva de l'usuari.",
-
-  "titol_7": "7. Protecció de dades",
-  "text_7": "El tractament de les dades personals recollides a través d'aquest lloc web es regeix per la nostra Política de Privacitat. Per a qualsevol qüestió relativa a l'ús de cookies, consulta la nostra Política de Cookies.",
-
-  "titol_8": "8. Resolució de litigis en línia",
-  "text_8": "En cas de contractació de serveis com a consumidor, la Comissió Europea posa a disposició dels usuaris una plataforma de resolució de litigis en línia, accessible a https://ec.europa.eu/consumers/odr.",
-
-  "titol_9": "9. Legislació aplicable i modificacions",
-  "text_9": "Aquest avís legal es regeix íntegrament per la legislació espanyola. Qualsevol conflicte es sotmetrà als jutjats i tribunals corresponents. POSAREMPRESA es reserva el dret a modificar aquest avís legal en qualsevol moment per adaptar-lo a canvis normatius o de l'activitat del lloc web, per la qual cosa es recomana consultar-lo periòdicament.",
-
-  "titol_10": "10. Contacte",
-  "text_10": "Per a qualsevol consulta relacionada amb aquest avís legal, pots contactar amb nosaltres a info@posardomini.com."
-},
+    "lssi_tit": "LLEI DELS SERVEIS DE LA SOCIETAT DE LA INFORMACIÓ (LSSI)",
+    "lssi_p1": "{company}, responsable del lloc web, d’ara endavant el RESPONSABLE, posa a disposició dels usuaris aquest document, amb el qual pretén fer complir les obligacions que estableix la Llei 34/2002, d’11 de juliol, de Serveis de la Societat de la Informació i de Comerç Electrònic (LSSICE), BOE núm. 166, així com informar tots els usuaris del lloc web sobre les condicions d’ús.",
+    "lssi_p2": "Qualsevol persona que accedeixi a aquest lloc web assumeix el paper d’usuari i es compromet a l’observança i el compliment rigorós de les disposicions que s’hi estableixen, així com de qualsevol altra disposició legal que hi sigui aplicable.",
+    "lssi_p3": "{company} es reserva el dret de modificar qualsevol tipus d’informació que pugui aparèixer al lloc web, sense l’obligació de preavisar o informar els usuaris d'aquestes modificacions, atès que es considera suficient la publicació al lloc web de {company}.",
+    "dades_tit": "DADES IDENTIFICADORES",
+    "dades_domain": "Nom del domini",
+    "dades_commercial": "Nom comercial",
+    "dades_company": "Denominació social",
+    "dades_tax": "NIF",
+    "dades_address": "Domicili social",
+    "dades_phone": "Telèfon",
+    "dades_email": "E-mail",
+    "dades_registry": "Registre Mercantil",
+    "registry_volume": "Volum",
+    "registry_folio": "Foli",
+    "registry_section": "Secció",
+    "registry_sheet": "Full",
+    "propietat_tit": "2. DRETS DE PROPIETAT INTEL·LECTUAL I INDUSTRIAL",
+    "propietat_p1": "El lloc web, incloent a títol enunciatiu però no limitatiu la seva programació, edició, compilació i altres elements necessaris per al seu funcionament, els dissenys, logotips, text i/o gràfics, són propietat del RESPONSABLE o, si és el cas, disposa de llicència o autorització expressa per part dels autors. Tots els continguts del lloc web es troben degudament protegits per la normativa de propietat intel·lectual i industrial, així com inscrits en els registres públics corresponents.",
+    "propietat_p2": "Independentment de la finalitat per a la qual fossin destinats, la reproducció total o parcial, ús, explotació, distribució i comercialització, requereix en tot cas l’autorització escrita prèvia per part del RESPONSABLE. Qualsevol ús no autoritzat prèviament es considera un incompliment greu dels drets de propietat intel·lectual o industrial de l’autor.",
+    "propietat_p3": "Els dissenys, logotips, text i/o gràfics aliens a {company} i que puguin aparèixer al lloc web, pertanyen als seus respectius propietaris, els quals són responsables de qualsevol possible controvèrsia que se’n pugui desprendre. {company} autoritza expressament que tercers puguin redirigir directament als continguts concrets del lloc web, i en tot cas redirigir al lloc web principal {url}",
+    "propietat_p4": "{company} reconeix a favor dels seus titulars els corresponents drets de propietat intel·lectual i industrial, sense implicar el seu sol esment o aparició al lloc web l’existència de drets o responsabilitat sobre aquests, ni el suport, patrocini o recomanació per part de {company}.",
+    "propietat_p5": "Per efectuar qualsevol tipus d’observació pel que fa a possibles incompliments dels drets de propietat intel·lectual o industrial, així com sobre qualsevol dels continguts del lloc web, podeu fer-ho a través del correu electrònic {email}.",
+    "exempcio_tit": "3. EXEMPCIÓ DE RESPONSABILITATS",
+    "exempcio_p1": "{company} s’eximeix de qualsevol tipus de responsabilitat derivada de la informació publicada al seu lloc web sempre que no tingui coneixement efectiu que aquesta informació hagi estat manipulada o introduïda per un tercer aliè a la mateixa o, si ho té, hagi actuat amb diligència per retirar les dades o fer impossible l’accés a elles.",
+    "cookies_tit": "ÚS DE COOKIES",
+    "cookies_p1": "Pot ser que aquest lloc web utilitzi cookies tècniques (petits arxius d’informació que el servidor envia a l’ordinador de qui accedeix a la pàgina) per dur a terme determinades funcions que es consideren imprescindibles per al correcte funcionament i visualització del web. Les cookies utilitzades tenen, en qualsevol cas, caràcter temporal, amb l’única finalitat de fer que la navegació sigui més eficient, i desapareixen en finalitzar la sessió de l’usuari. En cap cas, aquestes cookies proporcionen per si mateixes dades de caràcter personal i no s’utilitzaran per recollir dades d’aquest tipus.",
+    "cookies_p2": "Mitjançant l’ús de cookies també és possible que el servidor on es troba la web reconegui el navegador que utilitza l’usuari, amb la finalitat que la navegació sigui més senzilla, tot permetent, per exemple, l’accés dels usuaris que s’hagin registrat prèviament a les àrees, serveis, promocions o concursos reservats exclusivament a ells sense haver de registrar-se a cada visita. També es poden utilitzar per mesurar l’audiència, paràmetres de trànsit, controlar el progrés i el nombre d’entrades, etc. En aquests casos, les cookies són prescindibles tècnicament però beneficioses per a l’usuari. Aquest lloc web no instal·larà cookies prescindibles sense el consentiment previ de l’usuari.",
+    "cookies_p3": "Aquesta pàgina web utilitza cookies analítiques per a habilitar la funció de control de visites úniques amb la finalitat de facilitar-vos la navegació. S’informa tots els usuaris que visiten el web de l’ús d’aquestes cookies mitjançant un banner flotant, tot considerant que si accepten el tractament estan d’acord amb el seu ús. En cas d’acceptar-ne l’ús, el banner desapareixerà, encara que en tot moment podran revocar el consentiment i obtenir més informació tot consultant la nostra Política de cookies.",
+    "cookies_p4": "L’usuari té la possibilitat de configurar el seu navegador per ser alertat de la recepció de cookies i per impedir-ne la instal·lació al seu equip. Si us plau, consulteu les instruccions del vostre navegador per ampliar aquesta informació.",
+    "enllacos_tit": "POLÍTICA D'ENLLAÇOS",
+    "enllacos_p1": "Aquest lloc web pot contenir enllaços a pàgines web de tercers, incloses xarxes socials i altres plataformes externes. Aquests enllaços s'incorporen amb la finalitat de proporcionar informació addicional o facilitar l'accés a altres continguts d'interès. {company} no controla els continguts, les polítiques ni les pràctiques d'aquests llocs web externs i, per tant, no assumeix responsabilitat sobre la seva disponibilitat, exactitud o legalitat. L'accés a aquests llocs es fa sota la responsabilitat de l'usuari.",
+    "enllacos_p2": "Aquest lloc web pot mostrar ressenyes i opinions de clients publicades originalment en plataformes externes, com ara Google. Aquestes ressenyes són seleccionades i incorporades manualment per {company} al lloc web. La seva publicació té una finalitat informativa i no implica que {company} pugui modificar o controlar el contingut original de les plataformes d'origen. Les opinions expressades corresponen als seus autors.",
+    "enllacos_p3": "{company} treballa per mantenir el lloc web accessible i en correcte funcionament. La gestió tècnica i el servei d'allotjament web són prestats per BYTCAT DIGITAL SOLUTIONS, mitjançant una infraestructura de servidors virtuals privats (VPS) allotjada en centres de dades ubicats a Espanya. Aquesta infraestructura està subjecta a les mesures de seguretat i als requisits tècnics i normatius aplicables, inclosa la legislació espanyola i europea en matèria de protecció de dades i serveis digitals. Tot i això, no es garanteix la disponibilitat permanent i ininterrompuda del servei, ja que es poden produir interrupcions per tasques de manteniment, actualitzacions, incidències tècniques, problemes en els sistemes d'allotjament o altres circumstàncies que puguin afectar temporalment l'accés al lloc web.",
+    "enllacos_p4": "Si detecteu algun enllaç que no funcioni correctament, contingut inadequat o qualsevol altra incidència relacionada amb aquest lloc web, podeu comunicar-ho a {company} mitjançant el formulari de contacte disponible al web o a través del correu electrònic {email}.",
+    "ip_tit": "ADRECES IP",
+    "ip_p1": "El servidor que allotja aquest lloc web registra automàticament determinada informació tècnica relativa a les connexions dels usuaris, entre la qual pot figurar l'adreça IP, el nom del domini, la data i l'hora d'accés, així com els recursos sol·licitats. Una adreça IP és un identificador numèric assignat a un dispositiu quan es connecta a Internet.",
+    "ip_p2": "Aquesta informació queda registrada als fitxers d'activitat del servidor (logs) i s'utilitza per a finalitats de seguretat, supervisió tècnica, diagnòstic d'incidències i manteniment del correcte funcionament del lloc web, així com per detectar possibles accessos no autoritzats o activitats que puguin comprometre la seguretat del servei.",
+    "ip_p3": "La infraestructura d'allotjament i la gestió tècnica del servidor són prestades per BYTCAT DIGITAL SOLUTIONS, que pot tenir accés als registres tècnics en la mesura necessària per prestar els serveis d'allotjament, manteniment i suport tècnic, d'acord amb les obligacions contractuals i la normativa aplicable en matèria de protecció de dades personals.",
+    "jurisdiccio_tit": "4. LLEI APLICABLE I JURISDICCIÓ",
+    "jurisdiccio_p1": "Per a la resolució de totes les controvèrsies o qüestions relacionades amb aquest lloc web o de les activitats que s’hi duen a terme, s’aplicarà la legislació de {law}, a la qual se sotmeten expressament les parts, els quals tindran competència suficient per a la resolució de tots els conflictes derivats o relacionats amb el seu ús els Jutjats i Tribunals del domicili de l’USUARI o el lloc de compliment de l’obligació.",
+    "jurisdiccio_version": "Versió: {version}"    
+  },
 
 "seguretat": {
   "title": "Política de seguretat",
@@ -129,78 +140,246 @@
   },
   
   "cookies": {
-"title": "Política de cookies",
-"last_update": "Última actualització: juliol 2026",
+    "title": "POLÍTICA DE COOKIES",
+    "last_update": "Versió: novembre 2026",
 
-"titol_1": "1. Què són les cookies",
-"text_1": "Les cookies són petits arxius de text que els llocs web emmagatzemen al dispositiu de l'usuari quan els visita. Serveixen per recordar informació sobre la seva visita, com les preferències de navegació, i poden ser pròpies (gestionades directament per POSAREMPRESA) o de tercers (gestionades per altres entitats).",
+    "titol_1": "INFORMACIÓ SOBRE COOKIES",
+    "text_1_1": "D’acord amb la Llei 34/2002, d’11 de juliol, de serveis de la societat de la informació i de comerç electrònic (LSSI), en relació amb el Reglament (UE) 2016/679 del Parlament Europeu i del Consell, de 27 d’abril de 2016, General de Protecció de Dades (GDPR), i la Llei Orgànica 3/2018, de 5 de desembre, de Protecció de Dades i Garantia dels Drets Digitals (LOPDGDD), és obligatori obtenir el consentiment exprés de l’usuari de totes les pàgines web que fan servir cookies prescindibles, abans que aquest navegui per elles.",
 
-"titol_2": "2. Responsable",
-"text_2": "El responsable de l'ús de cookies en aquest lloc web és POSAREMPRESA, amb CIF POSARCIF i domicili a POSARDOMICILI. Per a qualsevol consulta, pots contactar a info@posardomini.com.",
+    "titol_2": "QUÈ SÓN LES COOKIES?",
+    "text_2_1": "Les cookies i altres tecnologies similars, com ara local shared objects, flash cookies o píxels, són eines emprades pels servidors web per emmagatzemar i recuperar informació sobre els seus visitants, així com per oferir un correcte funcionament del lloc.",
+    "text_2_2": "Mitjançant l’ús d’aquests dispositius es permet al servidor web recordar algunes dades referents a l’usuari, com les seves preferències per a la visualització de les pàgines d’aquest servidor, nom i contrasenya, productes que més li interessen, etc.",
 
-"titol_3": "3. Tipus de cookies que utilitzem",
-"text_3": "Aquest lloc web pot utilitzar els següents tipus de cookies: (a) Cookies tècniques o necessàries: imprescindibles pel funcionament bàsic de la web, com ara recordar el consentiment de cookies i mantenir les preferències de navegació necessàries per al correcte funcionament del lloc web. (b) Cookies de preferències: permeten recordar opcions de l'usuari, com ara les preferències de cookies i, si escau, les preferències relacionades amb l'idioma i la navegació. (c) Cookies analítiques: actualment POSAREMPRESA no utilitza cookies analítiques pròpies o de tercers per mesurar i analitzar l'ús de la web. La utilització de Google Search Console no implica, per si mateixa, la instal·lació de cookies analítiques als dispositius dels visitants del lloc web. (d) Cookies de màrqueting o publicitàries: actualment POSAREMPRESA no utilitza cookies de màrqueting o publicitàries.",
+    "titol_3": "COOKIES AFECTADES PER LA NORMATIVA I COOKIES EXCEPTUADES",
+    "text_3_1": "Segons la directiva de la UE, les cookies que requereixen el consentiment informat per part de l’usuari són les cookies analítiques i les de publicitat i afiliació, i queden exceptuades les de caràcter tècnic i les necessàries per al funcionament del lloc web o la prestació de serveis expressament sol·licitats per l’usuari.",
 
-"titol_4": "4. Cookies concretes utilitzades",
-"text_4": "Actualment, el lloc web pot utilitzar cookies pròpies necessàries per gestionar les preferències de consentiment de cookies de l'usuari i, si escau, les preferències de navegació. La identificació exacta de cada cookie, la seva finalitat, el seu tipus i la seva durada depenen de la implementació tècnica concreta del lloc web. La informació actualitzada sobre les cookies actives es pot consultar mitjançant el panell de configuració de cookies del lloc web. El lloc web també pot incorporar contingut de tercers mitjançant iframes, com ara Google Maps. Aquest servei pot establir cookies o realitzar altres operacions d'emmagatzematge al dispositiu de l'usuari d'acord amb les seves pròpies polítiques.",
+    "titol_4": "TIPUS DE COOKIES",
+    "subtitol_4_1": "SEGONS LA FINALITAT",
+    "text_4_1": "Cookies tècniques i funcionals: són les que permeten a l’usuari navegar a través d’una pàgina web, plataforma o aplicació i utilitzar les diferents opcions o serveis que hi hagi.",
+    "text_4_2": "Cookies d’anàlisi: són les que permeten al responsable d’aquestes monitorar i analitzar el comportament dels usuaris dels llocs web als quals estan vinculats. La informació recollida mitjançant aquest tipus de cookies s’utilitza en el mesurament de l’activitat dels llocs web, aplicació o plataforma i per elaborar perfils de navegació dels usuaris d’aquests llocs, aplicacions i plataformes, per tal d’introduir millores en funció de l’anàlisi de les dades d’ús que fan els usuaris del servei.",
+    "text_4_3": "Cookies publicitàries: són aquelles que permeten gestionar, de la manera més eficaç possible, els espais publicitaris que, si escau, l’editor hagi inclòs en una pàgina web, aplicació o plataforma des de la qual presta el servei sol·licitat segons criteris com el contingut editat o la freqüència en què es mostren els anuncis.",
+    "text_4_4": "Cookies de publicitat comportamental: recullen informació sobre les preferències i eleccions personals de l’usuari (retargeting) per permetre gestionar, de la manera més eficaç possible, els espais publicitaris que, si escau, l’editor hagi inclòs en una pàgina web, aplicació o plataforma des de la qual presta el servei sol·licitat.",
+    "text_4_5": "Cookies socials: són aquelles que han estat instal·lades per les plataformes de xarxes socials en els serveis per permetre-us compartir contingut amb els vostres amics i xarxes. Les plataformes de mitjans socials tenen la capacitat de rastrejar la vostra activitat en línia fora dels serveis. Això pot afectar el contingut i els missatges que veieu en altres serveis que visiteu.",
+    "text_4_6": "Cookies d’afiliats: permeten fer un seguiment de les visites procedents d’altres webs, amb les quals el lloc web estableix un contracte d’afiliació (empreses d’afiliació).",
+    "text_4_7": "Cookies de seguretat: emmagatzemen informació xifrada per evitar que les dades que s’hi guarden siguin vulnerables a atacs maliciosos de tercers.",
 
-"titol_5": "5. Cookies de tercers",
-"text_5": "Aquest lloc web incorpora contingut de tercers mitjançant iframes de Google Maps per mostrar mapes i ubicacions. En carregar-se aquest contingut, Google pot establir cookies o utilitzar altres tecnologies d'emmagatzematge i tractament de dades d'acord amb les seves pròpies polítiques. Actualment, el lloc web no incorpora altres serveis de tercers destinats a l'analítica, la publicitat o el màrqueting. POSAREMPRESA no utilitza actualment Google Analytics, Meta Pixel ni altres eines equivalents de seguiment publicitari o analític.",
+    "subtitol_4_2": "SEGONS LA PROPIETAT",
+    "text_4_8": "Cookies pròpies: són les que s’envien a l’equip terminal de l’usuari des d’un equip o domini gestionat pel mateix editor i des del qual es proporciona el servei sol·licitat per l’usuari.",
+    "text_4_9": "Cookies de tercers: són les que s’envien a l’equip terminal de l’usuari des d’un equip o domini que no és gestionat per l’editor, sinó per una altra entitat que tracta les dades obtingudes mitjançant les cookies.",
 
-"titol_6": "6. Base legal i consentiment",
-"text_6": "Les cookies tècniques i necessàries no requereixen consentiment previ, en tractar-se de cookies imprescindibles pel funcionament del lloc web (art. 22.2 LSSI-CE). La resta de cookies (analítiques, de preferències no essencials i de màrqueting) només s'instal·laran amb el consentiment previ, informat i explícit de l'usuari, que pot acceptar-les, rebutjar-les o configurar-les de manera granular mitjançant el panell de configuració de cookies disponible al lloc web. Pel que fa als continguts de tercers, com Google Maps, aquests poden estar subjectes a les tecnologies i polítiques pròpies del proveïdor corresponent.",
+    "subtitol_4_3": "SEGONS EL TERMINI DE CONSERVACIÓ",
+    "text_4_10": "Cookies de sessió: són un tipus de cookies dissenyades per obtenir i emmagatzemar dades mentre l’usuari accedeix a una pàgina web.",
+    "text_4_11": "Cookies persistents: són un tipus de cookies en què les dades segueixen emmagatzemades en el terminal i poden ser accedides i tractades durant un període definit pel responsable de la cookie, que pot durar des d’uns minuts fins a diversos anys.",
+      "tractament_tit": "TRACTAMENT DE DADES PERSONALS",
+    "tractament_intro": "{company} és el Responsable del tractament de les dades personals de l’Interessat i l’informa que aquestes dades es tractaran de conformitat amb el que estableix el Reglament (UE) 2016/679, de 27 d’abril de 2016 (GDPR), per la qual cosa se li facilita la següent informació del tractament:",
+    "tractament_finalitat_tit": "Finalitats del tractament:",
+    "tractament_finalitat": "Segons s’especifica en l’apartat de cookies que s’utilitzen en aquest lloc web.",
+    "tractament_legitimacio_tit": "Legitimació del tractament:",
+    "tractament_legitimacio": "Llevat dels casos en què resulti necessari per a la navegació per la web, per consentiment de l’interessat (art. 6.1.a GDPR).",
+    "tractament_conservacio_tit": "Criteris de conservació de les dades:",
+    "tractament_conservacio": "Segons s’especifica en l’apartat de cookies utilitzades al web.",
+    "tractament_comunicacio_tit": "Comunicació de les dades:",
+    "tractament_comunicacio": "No es comunicaran les dades a tercers, excepte en cookies propietat de tercers o per obligació legal.",
+    "tractament_drets_tit": "Drets que té l’Interessat:",
+    "tractament_dret1": "Dret a retirar el consentiment en qualsevol moment.",
+    "tractament_dret2": "Dret d’accés, rectificació, portabilitat i supressió de les seves dades i de limitació o oposició al seu tractament.",
+      "tractament_contacte_tit": "Dades de contacte per exercir els seus drets:",
+  "tractament_contacte": "{company}, {address}. Email: {email}.",
 
-"titol_7": "7. Com gestionar o retirar el consentiment",
-"text_7": "L'usuari pot modificar les seves preferències de cookies en qualsevol moment a través del panell de configuració accessible des del peu de pàgina del lloc web, o eliminar les cookies ja instal·lades des de la configuració del seu navegador. Retirar el consentiment no afectarà la licitud del tractament realitzat abans de la retirada.",
+  "titol_6": "COOKIES UTILITZADES EN AQUEST LLOC WEB",
+  "text_6_1": "A continuació es detallen les cookies identificades en la documentació facilitada. Les cookies de tercers poden dependre dels serveis externs incorporats al lloc web i de les condicions del proveïdor. La seva instal·lació efectiva i disponibilitat poden variar segons la configuració del servei i el consentiment de l’usuari.",
+  "subtitol_6_1": "COOKIES CONTROLADES PER L’EDITOR",
+  "subtitol_6_2": "Tècniques i funcionals",
 
-"titol_8": "8. Conservació",
-"text_8": "Cada cookie té una durada pròpia, indicada a l'apartat 4 d'aquesta política. Un cop transcorregut aquest termini, la cookie deixa de ser activa i, si escau, es tornarà a sol·licitar el consentiment de l'usuari.",
+  "table_owner": "Propietat",
+  "table_cookie": "Cookie",
+  "table_purpose": "Finalitat",
+  "table_duration": "Termini",
 
-"titol_9": "9. Modificacions d'aquesta política",
-"text_9": "POSAREMPRESA es reserva el dret de modificar aquesta Política de Cookies per adaptar-la a canvis normatius o a modificacions en l'ús de cookies del lloc web. Es recomana consultar-la periòdicament."
+  "tech_1_owner": "{domain}",
+  "tech_1_cookie": "cookie_consent",
+  "tech_1_purpose": "Cookie necessària per a la utilització de les opcions i serveis de la pàgina web.",
+  "tech_1_duration": "1 any",
+
+  "tech_2_owner": "{domain}",
+  "tech_2_cookie": "NEXT_LOCALE",
+  "tech_2_purpose": "Cookie necessària per a la utilització de les opcions i serveis de la pàgina web.",
+  "tech_2_duration": "4 hores",
+
+  "tech_3_owner": "google.com",
+  "tech_3_cookie": "__gsas",
+  "tech_3_purpose": "Cookie necessària per a la utilització de les opcions i serveis de la pàgina web, segons la classificació del document facilitat.",
+  "tech_3_duration": "1 any",
+
+  "tech_4_owner": "google.com",
+  "tech_4_cookie": "AEC",
+  "tech_4_purpose": "Cookie necessària per a la utilització de les opcions i serveis de la pàgina web, segons la classificació del document facilitat.",
+  "tech_4_duration": "5 mesos",
+
+  "tech_5_owner": "google.com",
+  "tech_5_cookie": "OGPC",
+  "tech_5_purpose": "Cookie necessària per a la utilització de les opcions i serveis de la pàgina web, segons la classificació del document facilitat.",
+  "tech_5_duration": "2 dies",
+
+  "tech_6_owner": "Google",
+  "tech_6_cookie": "SEARCH_SAMESITE",
+  "tech_6_purpose": "SameSite evita que el navegador enviï aquesta galeta juntament amb les sol·licituds entre llocs. L’objectiu principal és mitigar el risc de fuga d’informació d’origen creuat. També proporciona certa protecció contra atacs de falsificació de sol·licituds entre llocs.",
+  "tech_6_duration": "6 mesos",
+
+  "tech_7_owner": "google.com",
+  "tech_7_cookie": "SOCS",
+  "tech_7_purpose": "Cookie necessària per a la utilització de les opcions i serveis de la pàgina web, segons la classificació del document facilitat.",
+  "tech_7_duration": "6 mesos",
+
+  "subtitol_6_3": "Cookies de Google de tercers descrites en el document de referència",
+  "text_6_2": "Les cookies següents consten en la relació facilitada per l’advocada. No s’han de considerar una confirmació que {company} utilitzi serveis publicitaris o de seguiment. Poden estar vinculades a serveis de Google incorporats al web, com ara Google Maps. La seva activació efectiva i classificació s’han de contrastar amb el funcionament real del servei.",
+
+  "google_1_owner": "google.com",
+  "google_1_cookie": "__Secure-1PAPISID",
+  "google_1_purpose": "Utilitzada per l’entrega d’anuncis més rellevants, segmentació publicitària i manteniment de la seguretat de la sessió d’anuncis.",
+  "google_1_duration": "7 mesos",
+
+  "google_2_owner": "google.com",
+  "google_2_cookie": "__Secure-1PSID",
+  "google_2_purpose": "Cookie publicitària de Google Ads.",
+  "google_2_duration": "7 mesos",
+
+  "google_3_owner": "google.com",
+  "google_3_cookie": "__Secure-1PSIDCC",
+  "google_3_purpose": "Cookie publicitària de Google Ads.",
+  "google_3_duration": "7 mesos",
+
+  "google_4_owner": "Google",
+  "google_4_cookie": "__Secure-3PAPISID",
+  "google_4_purpose": "Aquestes galetes s’utilitzen per lliurar anuncis més rellevants per a vostè i els seus interessos.",
+  "google_4_duration": "7 mesos",
+
+  "google_5_owner": "Google",
+  "google_5_cookie": "__Secure-3PSID",
+  "google_5_purpose": "Aquestes galetes s’utilitzen per lliurar anuncis més rellevants per a vostè i els seus interessos.",
+  "google_5_duration": "7 mesos",
+
+  "google_6_owner": "google.com",
+  "google_6_cookie": "__Secure-3PSIDCC",
+  "google_6_purpose": "Cookie publicitària de Google Ads.",
+  "google_6_duration": "7 mesos",
+
+  "google_7_owner": "google.com",
+  "google_7_cookie": "__Secure-STRP",
+  "google_7_purpose": "Cookie publicitària de Google Ads.",
+  "google_7_duration": "Sessió",
+
+  "google_8_owner": "Google",
+  "google_8_cookie": "APISID",
+  "google_8_purpose": "Descarregar certes eines de Google i guardar certes preferències, per exemple, el nombre de resultats de la recerca per full o l’activació del filtre SafeSearch. Ajusta els anuncis que apareixen a la cerca de Google.",
+  "google_8_duration": "7 mesos",
+
+  "google_9_owner": "Google",
+  "google_9_cookie": "DV",
+  "google_9_purpose": "Aquestes galetes s’utilitzen per recollir estadístiques de la pàgina web i rastrejar les taxes de conversió i la personalització d’anuncis de Google.",
+  "google_9_duration": "Sessió",
+
+  "google_10_owner": "Google",
+  "google_10_cookie": "HSID",
+  "google_10_purpose": "Descarregar certes eines de Google i guardar certes preferències, per exemple, el nombre de resultats de la recerca per full o l’activació del filtre SafeSearch. Ajusta els anuncis que apareixen a la cerca de Google.",
+  "google_10_duration": "7 mesos",
+
+  "google_11_owner": "Google",
+  "google_11_cookie": "NID",
+  "google_11_purpose": "Aquestes galetes s’utilitzen per recollir estadístiques de la pàgina web i rastrejar les taxes de conversió i la personalització d’anuncis de Google.",
+  "google_11_duration": "7 mesos",
+
+  "google_12_owner": "Google",
+  "google_12_cookie": "SAPISID",
+  "google_12_purpose": "Descarregar certes eines de Google i guardar certes preferències, per exemple, el nombre de resultats de la recerca per full o l’activació del filtre SafeSearch. Ajusta els anuncis que apareixen a la cerca de Google.",
+  "google_12_duration": "7 mesos",
+
+  "google_13_owner": "Google",
+  "google_13_cookie": "SID",
+  "google_13_purpose": "Descarregar certes eines de Google i guardar certes preferències, per exemple, el nombre de resultats de la recerca per full o l’activació del filtre SafeSearch. Ajusta els anuncis que apareixen a la cerca de Google.",
+  "google_13_duration": "7 mesos",
+
+  "google_14_owner": "Google",
+  "google_14_cookie": "SIDCC",
+  "google_14_purpose": "Descarregar certes eines de Google i guardar certes preferències, per exemple, el nombre de resultats de la recerca per full o l’activació del filtre SafeSearch. Ajusta els anuncis que apareixen a la cerca de Google.",
+  "google_14_duration": "7 mesos",
+
+  "google_15_owner": "Google",
+  "google_15_cookie": "SSID",
+  "google_15_purpose": "Baixa determinades eines de Google i desa determinades preferències, per exemple, el nombre de resultats de cerca per pàgina o l’activació del filtre SafeSearch. Ajusta els anuncis que apareixen a la Cerca de Google.",
+  "google_15_duration": "7 mesos",
+
+  "titol_7": "COOKIES DE TERCERS",
+  "text_7_1": "Els serveis de tercers són aliens al control de l’editor. Els proveïdors poden modificar en qualsevol moment les seves condicions de servei, finalitat i ús de les cookies, etc.",
+  "text_7_2": "Aquest lloc web incorpora contingut de tercers mitjançant iframes de Google Maps per mostrar mapes i ubicacions. En carregar-se aquest contingut, Google pot establir cookies o utilitzar altres tecnologies d’emmagatzematge i tractament de dades d’acord amb les seves pròpies polítiques. Actualment, el lloc web no incorpora serveis propis d’analítica ni eines de publicitat o seguiment com Google Analytics o Meta Pixel.",
+  "subtitol_7_1": "PROVEÏDORS EXTERNS D’AQUEST LLOC WEB",
+  "table_provider": "Editor",
+  "table_privacy": "Política de privacitat",
+  "provider_no_link": "Consulteu la política de privacitat de Google indicada anteriorment.",
+
+  "titol_8": "PANELL DE CONFIGURACIÓ DE COOKIES",
+  "text_8_1": "Des d’aquest panell podeu configurar les cookies que el lloc web pot instal·lar en el vostre navegador, excepte les cookies tècniques o funcionals que són necessàries per a la navegació i la utilització de les diferents opcions o serveis que s’ofereixen.",
+  "text_8_2": "Panell de cookies",
+  "titol_9": "COM GESTIONAR LES COOKIES DES DEL NAVEGADOR",
+  "browser_action_1": "Eliminar les cookies del dispositiu",
+  "browser_text_1": "Les cookies que ja es troben en un dispositiu es poden eliminar esborrant l’historial del navegador, de manera que se suprimeixen les cookies de tots els llocs web visitats. No obstant això, també es pot perdre part de la informació desada (per exemple, les dades d’inici de sessió o les preferències de lloc web).",
+
+  "browser_action_2": "Gestionar les cookies específiques del lloc",
+  "browser_text_2": "Per tenir un control més precís de les cookies específiques de cada lloc, els usuaris poden ajustar la seva configuració de privacitat i cookies al navegador.",
+
+  "browser_action_3": "Bloquejar les cookies",
+  "browser_text_3": "Encara que la majoria dels navegadors moderns es poden configurar per evitar que s’instal·lin cookies en els dispositius, això pot obligar a ajustar manualment determinades preferències cada vegada que es visiti un lloc o pàgina. A més, alguns serveis i característiques poden no funcionar correctament (per exemple, els inicis de sessió amb perfil).",
+
+  "titol_10": "COM ELIMINAR LES COOKIES DELS NAVEGADORS MÉS COMUNS",
+
+  "browser_chrome": "Chrome",
+  "browser_chrome_url": "http://support.google.com/chrome/answer/95647?hl=es",
+
+  "browser_edge": "Edge",
+  "browser_edge_url": "https://support.microsoft.com/es-es/microsoft-edge/eliminar-las-cookies-en-microsoft-edge-63947406-40ac-c3b8-57b9-2a946a29ae09",
+
+  "browser_explorer": "Explorer",
+  "browser_explorer_url": "https://support.microsoft.com/es-es/help/278835/how-to-delete-cookie-files-in-internet-explorer",
+
+  "browser_firefox": "Firefox",
+  "browser_firefox_url": "https://www.mozilla.org/es-ES/privacy/websites/#cookies",
+
+  "browser_safari": "Safari",
+  "browser_safari_url": "https://support.apple.com/es-es/guide/safari/sfri11471/mac",
+
+  "browser_opera": "Opera",
+  "browser_opera_url": "https://help.opera.com/en/latest/security-and-privacy/#clearBrowsingData",
+    "cookies_version": "Versió: {version}"
 
 },
 
 "privacy": {
-  "title": "Política de privacitat",
-  "last_update": "Última actualització: juliol 2026",
-
-  "titol_1": "1. Responsable del tractament",
-  "text_1": "El responsable del tractament de les dades personals és POSAREMPRESA, amb CIF POSARCIF i domicili a POSARDOMICILI. Pots contactar amb nosaltres a través del correu electrònic info@posardomini.com.",
-
-  "titol_2": "2. Dades que recollim",
-  "text_2": "Nom i correu electrònic quan l'usuari omple el formulari de contacte. Addicionalment, correu electrònic (i, si escau, nom) quan l'usuari dona el seu consentiment exprés per rebre comunicacions comercials.",
-
-  "titol_3": "3. Finalitat del tractament",
-  "text_3": "Les dades del formulari de contacte es fan servir únicament per respondre consultes i gestionar la comunicació amb els usuaris. De manera independent i únicament si l'usuari hi dóna el seu consentiment exprés i separat, la seva adreça de correu electrònic es farà servir per enviar-li comunicacions comercials i publicitàries pròpies de POSAREMPRESA (newsletters, promocions, novetats) mitjançant la plataforma Listmonk.",
-
-  "titol_4": "4. Base legal",
-  "text_4": "El tractament de les dades del formulari de contacte es basa en el consentiment de l'usuari en enviar-lo voluntàriament (art. 6.1.a RGPD). L'enviament de comunicacions comercials per correu electrònic es basa igualment en el consentiment exprés, informat i separat de l'usuari (art. 6.1.a RGPD i art. 21 LSSI-CE), atorgat mitjançant una casella de verificació específica no marcada per defecte. Aquest consentiment es pot retirar en qualsevol moment, sense efectes retroactius, contactant a info@posardomini.com o fent servir l'enllaç de baixa inclòs a cada comunicació.",
-
-  "titol_5": "5. Conservació de les dades",
-  "text_5": "Les dades del formulari de contacte es conservaran mentre duri la gestió de la consulta i, un cop resolta, durant 6 mesos per atendre possibles responsabilitats. Les dades emprades per a l'enviament de comunicacions comercials es conservaran mentre l'usuari no retiri el seu consentiment o fins que finalitzi la relació amb POSAREMPRESA, moment en què seran suprimides o anonimitzades.",
-  
-  "titol_6": "6. Destinataris i encarregats del tractament",
-  "text_6": "No es cediran dades personals a tercers, excepte obligació legal. Per a la prestació de determinats serveis, el responsable del tractament compta amb proveïdors que actuen com a encarregats del tractament i que poden accedir a les dades únicament per prestar els serveis contractats, sota les corresponents mesures de seguretat i els contractes exigits per la normativa de protecció de dades. Entre aquests proveïdors es poden trobar serveis d'allotjament, infraestructura, enviament de correu electrònic i gestió tècnica dels formularis de contacte.",
-
-  "titol_6_1": "6.1. Gestió tècnica dels formularis de contacte",
-
-  "text_6_1": "Per a la gestió tècnica dels formularis de contacte, el responsable del tractament utilitza els serveis de BYTCAT DIGITAL SOLUTIONS SL, que actua com a encarregat del tractament d'acord amb l'article 28 del Reglament (UE) 2016/679 (RGPD). Les dades es processen exclusivament amb la finalitat de gestionar l'enviament de les consultes i garantir el correcte funcionament tècnic del servei. BYTCAT no utilitza aquestes dades per a finalitats pròpies ni les comunica a tercers, excepte obligació legal.",
-
-  "text_6_2": "Pots obtenir més informació sobre BYTCAT DIGITAL SOLUTIONS SL, les seves polítiques de privacitat, els seus serveis tecnològics i les dades identificatives de l'empresa a través dels enllaços oficials següents:",
-
-  "titol_7": "7. Conseqüències de no facilitar les dades",
-  "text_7": "La indicació de les dades sol·licitades al formulari és necessària per poder atendre la consulta. En cas de no facilitar-les, no serà possible gestionar-la.",
-
-  "titol_8": "8. Drets dels usuaris",
-  "text_8": "Els usuaris poden exercir en qualsevol moment els drets d'accés, rectificació, supressió, limitació, portabilitat i oposició al tractament, contactant a info@posardomini.com. POSAREMPRESA respondrà a la sol·licitud en el termini màxim d'un mes. Així mateix, si l'usuari considera que el tractament de les seves dades no s'ajusta a la normativa vigent, té dret a presentar una reclamació davant l'Agència Espanyola de Protecció de Dades (www.aepd.es).",
-
-  "titol_9": "9. Seguretat",
-  "text_9": "S'apliquen mesures tècniques i organitzatives adequades per garantir la seguretat de les dades personals i evitar-ne l'alteració, pèrdua, tractament o accés no autoritzat.",
-
-  "titol_10": "10. Cookies i analítica",
-  "text_10": "Actualment aquesta web no utilitza cookies de seguiment ni eines d'analítica. En cas d'incorporar-les en el futur, aquesta política serà actualitzada i s'informarà a través del corresponent avís de cookies."
-},
+  "info_tit": "1. INFORMACIÓ PER A L’USUARI",
+  "info_q1": "Qui és el responsable del tractament de les teves dades personals?",
+  "info_a1": "{company} és el RESPONSABLE del tractament de les dades personals de l’USUARI i l’informa que aquestes dades es tractaran de conformitat amb el que estableix el Reglament (UE) 2016/679, de 27 d’abril (GDPR), i la Llei Orgànica 3/2018, de 5 de desembre (LOPDGDD).",
+  "info_q2": "Per a què tractem les teves dades personals i per què ho fem?",
+  "info_a2": "Segons el formulari on hàgim obtingut les vostres dades personals, les tractarem de manera confidencial per assolir les finalitats següents:",
+  "info_a2_item1": "Resposta a les vostres consultes i comandes",
+  "info_q3": "Durant quant de temps guardarem les teves dades personals?",
+  "info_a3": "Es conservaran durant el temps necessari per mantenir la finalitat del tractament o mentre hi hagi prescripcions legals que en dictaminin la custòdia i quan ja no sigui necessari per aquest motiu, se suprimiran amb mesures de seguretat adequades per garantir que les dades siguin anonimitzades o totalment destruïdes.",
+  "info_q4": "A qui facilitem les vostres dades personals?",
+  "info_a4": "No es preveu cap comunicació de dades personals a tercers excepte si fos necessari per al desenvolupament i execució de les finalitats del tractament, als nostres proveïdors de serveis relacionats amb comunicacions, amb els quals {company} ha formalitzat els contractes de confidencialitat i d’encarregat de tractament exigits per la normativa vigent de privacitat.",
+  "drets_tit": "Quins són els teus drets?",
+  "drets_intro": "Els drets que té l’USUARI són:",
+  "drets_1": "Dret a retirar el consentiment en qualsevol moment.",
+  "drets_2": "Dret d’accés, rectificació, portabilitat i supressió de les vostres dades i de limitació o oposició al seu tractament.",
+  "drets_3": "Dret a presentar una reclamació davant l’autoritat de control (www.aepd.es) si considera que el tractament no s’ajusta a la normativa vigent.",
+  "drets_contacte_tit": "Dades de contacte per exercir els seus drets:",
+  "drets_contacte": "{company}, a {address}. E-mail: {email}.",
+  "obligatori_tit": "2. CARÀCTER OBLIGATORI O FACULTATIU DE LA INFORMACIÓ FACILITADA PER L’USUARI",
+  "obligatori_p1": "Els USUARIS, per mitjà de les caselles corresponents i la introducció de dades en els camps marcats en el formulari de contacte o presentats en formularis de descàrrega, accepten expressament i de manera lliure i inequívoca que les seves dades són necessàries per atendre la seva petició per part del prestador, i que, per tant, la inclusió de les dades en els camps restants és voluntària. L’USUARI garanteix que les dades personals facilitades a {company} són verídiques i es fa responsable de comunicar-ne qualsevol modificació.",
+  "obligatori_p2": "{company} informa que totes les dades sol·licitades a través del lloc web són obligatòries, ja que són necessàries per a la prestació d’un servei òptim a l’USUARI. En cas que no es facilitin totes les dades, no es garanteix que la informació i els serveis facilitats s’ajustin completament a les seves necessitats.",
+  "seguretat_tit": "3. MESURES DE SEGURETAT",
+  "seguretat_p1": "De conformitat amb el que estableixen les normatives vigents en matèria de protecció de dades personals, {company} manifesta que compleix les disposicions del GDPR i de la LOPDGDD per al tractament de les dades personals de la seva responsabilitat, i especialment els principis descrits a l’article 5 del GDPR, segons els quals les dades es tracten de manera lícita, lleial i transparent en relació amb l’interessat, i són adequades, pertinents i limitades al que és necessari en relació amb les finalitats per a les quals es tracten.",
+  "seguretat_p2": "{company} garanteix que ha implementat les mesures tècniques i organitzatives apropiades per aplicar les mesures de seguretat que estableixen el GDPR i la LOPDGDD, amb la finalitat de protegir els drets i les llibertats dels USUARIS, i que els ha facilitat la informació adequada perquè puguin exercir-los.",
+  "seguretat_p3": "Per a més informació sobre les garanties de privacitat, pots adreçar-te a {company}, a {address}. E-mail: {email}.",
+  "seguretat_version": "Versió: {version}"
+ },
 
 "legal": {
   "title": "Quina política desitges llegir?",

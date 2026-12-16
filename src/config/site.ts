@@ -1,5 +1,8 @@
+
 export const site = {
   name: "POSAREMPRESA",
+  legalName: "RAO SOCIAL EMPRESA",
+  taxId: "NIF_EMPRESA",
   url: "https://posardomini.com",
   logo: "/logos/logo.png",
   image: "/images/og-caca.jpg",
@@ -14,6 +17,8 @@ export const site = {
 
   contact: {
     telephone: "",
+    factoryTelephone: "",
+    storeTelephone: "",
     email: "",
   },
 
@@ -26,11 +31,29 @@ export const site = {
   },
 
   location: {
-    latitude: undefined,
-    longitude: undefined,
+    latitude: undefined as number | undefined,
+    longitude: undefined as number | undefined,
   },
 
   areaServed: "",
 
-  social: [],
+  social: [] as string[],
+
+  legal: {
+    representative: "",
+    dataProtectionEmail: "",
+    privacyAuthority: "Agencia Española de Protección de Datos",
+    jurisdiction: "Espanya",
+    versionDate: "Data de edicio",
+
+    commercialName: "",
+
+    registration: {
+      registry: "",
+      volume: "",
+      folio: "",
+      section: "",
+      sheet: "",
+    },
+  },
 };

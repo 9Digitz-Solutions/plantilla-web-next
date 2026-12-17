@@ -82,25 +82,25 @@
 
 "seguretat": {
   "title": "Política de seguretat",
-  "last_update": "Última actualització: juliol 2026",
+  "last_update": "Última actualització: {version}",
 
   "titol_1": "1. Objectiu",
-  "text_1": "L'objectiu d'aquesta política és descriure les mesures de seguretat aplicades per POSAREMPRESA per protegir la informació tractada a través del seu lloc web.",
+  "text_1": "L'objectiu d'aquesta política és descriure les mesures de seguretat aplicades per {company} per protegir la informació tractada a través del seu lloc web.",
 
   "titol_2": "2. Infraestructura",
-  "text_2": "El lloc web està allotjat en un servidor privat (VPS) gestionat directament per POSAREMPRESA i contractat amb un proveïdor extern de serveis d'infraestructura cloud.",
+  "text_2": "El lloc web està allotjat en un servidor privat (VPS) gestionat directament per BYTCAT DIGITAL SOLUTIONS i contractat amb un proveïdor extern de serveis d'infraestructura cloud.",
 
   "titol_3": "3. Mesures de seguretat tècniques",
   "text_3": "El lloc web utilitza connexió segura HTTPS per protegir la transmissió de dades. Addicionalment, s'apliquen mesures de configuració segura del servidor, actualitzacions periòdiques del sistema i control d'accés mitjançant credencials.",
 
   "titol_4": "4. Tractament i emmagatzematge de dades",
-  "text_4": "Les dades rebudes a través del formulari de contacte (nom, correu electrònic i telèfon) es reben per correu electrònic, sistema que compta amb les seves pròpies mesures de seguretat. Les dades dels usuaris que consenten rebre comunicacions comercials s'emmagatzemen a la base de dades de la plataforma d'enviament de correu Listmonk, allotjada al mateix servidor gestionat per POSAREMPRESA, amb accés restringit. En tots dos casos, les dades es conserven només durant els terminis descrits a la Política de Privacitat, i l'usuari pot sol·licitar-ne la supressió en qualsevol moment.",
+  "text_4": "Les dades rebudes a través del formulari de contacte (nom, correu electrònic i telèfon) es reben per correu electrònic, sistema que compta amb les seves pròpies mesures de seguretat. Les dades dels usuaris que consenten rebre comunicacions comercials s'emmagatzemen a la base de dades de la plataforma d'enviament de correu Listmonk, allotjada al mateix servidor gestionat per {company}, amb accés restringit. En tots dos casos, les dades es conserven només durant els terminis descrits a la Política de Privacitat, i l'usuari pot sol·licitar-ne la supressió en qualsevol moment.",
 
   "titol_5": "5. Còpies de seguretat",
   "text_5": "Es realitzen còpies de seguretat periòdiques dels sistemes i bases de dades, emmagatzemades de manera segura, amb l'objectiu de garantir la disponibilitat i recuperació de la informació en cas d'incidència.",
 
   "titol_6": "6. Accés a la informació",
-  "text_6": "L'accés a la informació rebuda està restringit exclusivament al personal autoritzat de POSAREMPRESA.",
+  "text_6": "L'accés a la informació rebuda està restringit exclusivament al personal autoritzat de {company}.",
 
   "titol_7": "7. Proveïdors externs",
   "text_7": "El proveïdor d'infraestructura cloud actua, en la seva condició d'encarregat de tractament, sota contracte que garanteix la confidencialitat, integritat i seguretat de les dades tractades, d'acord amb l'article 28 RGPD.",
@@ -109,13 +109,13 @@
   "text_8": "S'apliquen mesures tècniques i organitzatives per prevenir accessos no autoritzats, pèrdua de dades o ús indegut de la informació.",
 
   "titol_9": "9. Notificació de violacions de seguretat",
-  "text_9": "En cas de detectar-se una violació de la seguretat de les dades personals que comporti un risc per als drets i llibertats dels usuaris, POSAREMPRESA ho notificarà a l'Agència Espanyola de Protecció de Dades en el termini màxim de 72 hores des de tenir-ne coneixement, tal com estableix l'article 33 RGPD. Si el risc és elevat, també s'informarà directament els usuaris afectats, d'acord amb l'article 34 RGPD.",
+  "text_9": "En cas de detectar-se una violació de la seguretat de les dades personals que comporti un risc per als drets i llibertats dels usuaris, {company} ho notificarà a l'Agència Espanyola de Protecció de Dades en el termini màxim de 72 hores des de tenir-ne coneixement, tal com estableix l'article 33 RGPD. Si el risc és elevat, també s'informarà directament els usuaris afectats, d'acord amb l'article 34 RGPD.",
 
   "titol_10": "10. Limitacions de seguretat",
   "text_10": "Tot i les mesures adoptades, cap sistema connectat a internet pot garantir una seguretat absoluta.",
 
   "titol_11": "11. Contacte",
-  "text_11": "Per qualsevol qüestió relacionada amb la seguretat de la informació, pots contactar amb info@posardomini.com."
+  "text_11": "Per qualsevol qüestió relacionada amb la seguretat de la informació, pots contactar amb {email}."
 },
 
   "cookie_comp": {
@@ -386,6 +386,7 @@
   "subtitle": "Ep! Aquesta pàgina se suposa que no existeix! Entenem que navegant has acabat naufragant a aquí... Si el que busques són polítiques, selecciona la que tenies intenció de llegir.",
   "privacy": "Política de Privacitat",
   "legal_notice": "Avís Legal",
-  "security": "Política de Seguretat"
+  "security": "Política de Seguretat",
+  "cookie": "Política de Cookies"
 }
 }

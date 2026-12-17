@@ -2,5 +2,336 @@
   "home": {
     "title": "Títol placeholder",
     "description": "Descripció base"
-  }
+  },
+
+"avis": {
+  "lssi_tit": "INFORMATION SOCIETY SERVICES ACT (LSSI)",
+  "lssi_p1": "{company}, the entity responsible for this website, hereinafter referred to as the CONTROLLER, makes this document available to users in order to comply with the obligations established under Spanish Law 34/2002 of 11 July on Information Society Services and Electronic Commerce (LSSICE), Official State Gazette (BOE) No. 166, and to inform all website users of the terms and conditions of use.",
+  "lssi_p2": "Any person accessing this website assumes the role of user and undertakes to strictly observe and comply with the provisions set out herein, as well as any other applicable legal provisions.",
+  "lssi_p3": "{company} reserves the right to modify any information that may appear on the website, without any obligation to give prior notice of or inform users about such modifications, as publication on the {company} website shall be deemed sufficient.",
+  "dades_tit": "IDENTIFICATION DETAILS",
+  "dades_domain": "Domain name",
+  "dades_commercial": "Trade name",
+  "dades_company": "Registered company name",
+  "dades_tax": "Tax Identification Number (NIF)",
+  "dades_address": "Registered office",
+  "dades_phone": "Telephone",
+  "dades_email": "Email",
+  "dades_registry": "Commercial Registry",
+  "registry_volume": "Volume",
+  "registry_folio": "Folio",
+  "registry_section": "Section",
+  "registry_sheet": "Sheet",
+  "propietat_tit": "2. INTELLECTUAL AND INDUSTRIAL PROPERTY RIGHTS",
+  "propietat_p1": "The website, including, but not limited to, its programming, editing, compilation and other elements necessary for its operation, as well as its designs, logos, texts and/or graphics, are the property of the CONTROLLER or, where applicable, the CONTROLLER holds a licence or express authorisation from their authors. All website content is duly protected under intellectual and industrial property laws and is registered in the relevant public registers.",
+  "propietat_p2": "Regardless of the purpose for which they are intended, any total or partial reproduction, use, exploitation, distribution or commercialisation requires the prior written authorisation of the CONTROLLER in all cases. Any use without prior authorisation shall be deemed a serious infringement of the author's intellectual or industrial property rights.",
+  "propietat_p3": "Any designs, logos, texts and/or graphics belonging to third parties other than {company} that may appear on the website are the property of their respective owners, who are responsible for any potential disputes that may arise in connection with them. {company} expressly authorises third parties to link directly to specific content on the website and, in all cases, to link to the main website at {url}.",
+  "propietat_p4": "{company} acknowledges the corresponding intellectual and industrial property rights in favour of their respective holders. Their mere mention or appearance on the website does not imply the existence of any rights or liability on the part of {company} in relation thereto, nor does it imply any endorsement, sponsorship or recommendation by {company}.",
+  "propietat_p5": "Any comments regarding potential infringements of intellectual or industrial property rights, or concerning any of the website's content, may be submitted by email to {email}.",
+  "exempcio_tit": "3. DISCLAIMER OF LIABILITY",
+  "exempcio_p1": "{company} shall be exempt from any liability arising from information published on its website, provided that it has no actual knowledge that such information has been manipulated or introduced by a third party unrelated to it or, if it does have such knowledge, that it has acted diligently to remove the data or disable access to them.",
+  "cookies_tit": "USE OF COOKIES",
+  "cookies_p1": "This website may use technical cookies (small information files sent by the server to the computer of the person accessing the page) to perform certain functions considered essential for the proper operation and display of the website. The cookies used are, in all cases, temporary and are intended solely to make browsing more efficient. They disappear when the user's session ends. Under no circumstances do these cookies themselves provide personal data, nor are they used to collect such data.",
+  "cookies_p2": "Through the use of cookies, the server hosting the website may also recognise the browser used by the user in order to make browsing easier, allowing, for example, users who have previously registered to access areas, services, promotions or competitions reserved exclusively for them without having to register on each visit. Cookies may also be used to measure audience figures and traffic parameters, monitor progress and the number of visits, etc. In these cases, cookies are not technically essential but are beneficial to the user. This website will not install non-essential cookies without the user's prior consent.",
+  "cookies_p3": "This website uses analytics cookies to enable the tracking of unique visits in order to make browsing easier. All users visiting the website are informed of the use of these cookies through a floating banner. By accepting the processing, users are deemed to agree to their use. If users accept their use, the banner will disappear; however, they may withdraw their consent at any time and obtain further information by consulting our Cookie Policy.",
+  "cookies_p4": "Users may configure their browsers to receive alerts when cookies are received and to prevent cookies from being installed on their devices. Please refer to your browser's instructions for further information.",
+  "enllacos_tit": "LINKING POLICY",
+  "enllacos_p1": "This website may contain links to third-party websites, including social networks and other external platforms. These links are included for the purpose of providing additional information or facilitating access to other content of interest. {company} does not control the content, policies or practices of these external websites and, therefore, accepts no responsibility for their availability, accuracy or legality. Access to these websites is the user's own responsibility.",
+  "enllacos_p2": "This website may display customer reviews and opinions originally published on external platforms, such as Google. These reviews are selected and manually incorporated into the website by {company}. Their publication is for informational purposes and does not imply that {company} can modify or control the original content published on the source platforms. The opinions expressed belong to their respective authors.",
+  "enllacos_p3": "{company} endeavours to keep the website accessible and functioning properly. Technical management and web hosting services are provided by BYTCAT DIGITAL SOLUTIONS through an infrastructure of virtual private servers (VPS) hosted in data centres located in Spain. This infrastructure is subject to the applicable security measures and technical and regulatory requirements, including Spanish and European legislation on data protection and digital services. Nevertheless, permanent and uninterrupted service availability is not guaranteed, as interruptions may occur due to maintenance work, updates, technical incidents, problems with hosting systems or other circumstances that may temporarily affect access to the website.",
+  "enllacos_p4": "If you identify any link that does not work properly, inappropriate content or any other issue relating to this website, you may report it to {company} by using the contact form available on the website or by sending an email to {email}.",
+  "ip_tit": "IP ADDRESSES",
+  "ip_p1": "The server hosting this website automatically records certain technical information relating to users' connections, which may include the IP address, domain name, date and time of access, as well as the resources requested. An IP address is a numerical identifier assigned to a device when it connects to the Internet.",
+  "ip_p2": "This information is recorded in the server activity files (logs) and is used for security purposes, technical monitoring, incident diagnosis and maintenance of the proper functioning of the website, as well as to detect possible unauthorised access or activities that may compromise the security of the service.",
+  "ip_p3": "The hosting infrastructure and technical management of the server are provided by BYTCAT DIGITAL SOLUTIONS, which may access the technical logs to the extent necessary to provide hosting, maintenance and technical support services, in accordance with its contractual obligations and the applicable regulations on the protection of personal data.",
+  "jurisdiccio_tit": "4. APPLICABLE LAW AND JURISDICTION",
+  "jurisdiccio_p1": "For the resolution of all disputes or matters relating to this website or the activities carried out through it, the laws of {law} shall apply, to which the parties expressly submit. The Courts and Tribunals of the USER's place of residence or of the place where the obligation is to be fulfilled shall have jurisdiction to resolve all disputes arising from or relating to its use.",
+  "jurisdiccio_version": "Version: {version}"
+
+},
+
+"privacy": {
+  "info_tit": "1. INFORMATION FOR USERS",
+  "info_q1": "Who is the data controller responsible for processing your personal data?",
+  "info_a1": "{company} is the DATA CONTROLLER responsible for processing the USER'S personal data and hereby informs you that such data will be processed in accordance with the provisions of Regulation (EU) 2016/679 of 27 April (GDPR) and Organic Law 3/2018 of 5 December (LOPDGDD).",
+  "info_q2": "For what purposes do we process your personal data and on what legal basis?",
+  "info_a2": "Depending on the form through which we have obtained your personal data, we will process it confidentially for the following purposes:",
+  "info_a2_item1": "Responding to your enquiries and requests",
+  "info_q3": "How long will we retain your personal data?",
+  "info_a3": "Your personal data will be retained for as long as necessary to fulfil the purpose of the processing or for as long as statutory limitation periods require us to retain it. Once the data is no longer necessary for that purpose, it will be deleted using appropriate security measures to ensure that the data is anonymised or completely destroyed.",
+  "info_q4": "To whom do we disclose your personal data?",
+  "info_a4": "No disclosure of personal data to third parties is envisaged, except where necessary for the development and performance of the processing purposes, namely to our service providers relating to communications, with whom {company} has entered into the confidentiality and data processing agreements required under the applicable privacy legislation.",
+  "drets_tit": "What are your rights?",
+  "drets_intro": "The USER is entitled to the following rights:",
+  "drets_1": "The right to withdraw consent at any time.",
+  "drets_2": "The right to access, rectify, port and erase your personal data, as well as the right to restrict or object to its processing.",
+  "drets_3": "The right to lodge a complaint with the supervisory authority (www.aepd.es) if you consider that the processing does not comply with the applicable legislation.",
+  "drets_contacte_tit": "Contact details for exercising your rights:",
+  "drets_contacte": "{company}, at {address}. Email: {email}.",
+  "obligatori_tit": "2. MANDATORY OR OPTIONAL NATURE OF THE INFORMATION PROVIDED BY THE USER",
+  "obligatori_p1": "By ticking the relevant boxes and entering data in the fields marked with an asterisk (*) in the contact form or provided in the download forms, USERS expressly, freely and unequivocally acknowledge that their data is necessary for the service provider to process their request, while providing data in the remaining fields is voluntary. The USER guarantees that the personal data provided to {company} is accurate and undertakes to notify {company} of any changes thereto.",
+  "obligatori_p2": "{company} informs users that all data requested through the website is mandatory, as it is necessary to provide the USER with an optimal service. Failure to provide all the requested data means that the information and services provided cannot be guaranteed to fully meet the USER'S needs.",
+  "seguretat_tit": "3. SECURITY MEASURES",
+  "seguretat_p1": "In accordance with the provisions of the applicable personal data protection legislation, {company} declares that it complies with the requirements of the GDPR and the LOPDGDD regarding the processing of personal data for which it is responsible and, in particular, with the principles set out in Article 5 of the GDPR, according to which personal data must be processed lawfully, fairly and transparently in relation to the data subject, and must be adequate, relevant and limited to what is necessary in relation to the purposes for which it is processed.",
+  "seguretat_p2": "{company} guarantees that it has implemented the appropriate technical and organisational measures to apply the security measures established by the GDPR and the LOPDGDD, in order to protect the rights and freedoms of USERS, and that it has provided them with the appropriate information to enable them to exercise those rights.",
+  "seguretat_p3": "For further information regarding privacy safeguards, you may contact {company}, at {address}. Email: {email}.",
+  "seguretat_version": "Version: {version}"
+},
+
+"cookies": {
+    "title": "COOKIE POLICY",
+    "last_update": "Version: November 2026",
+
+    "titol_1": "INFORMATION ABOUT COOKIES",
+    "text_1_1": "In accordance with Law 34/2002 of 11 July on Information Society Services and Electronic Commerce (LSSI), in conjunction with Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016, General Data Protection Regulation (GDPR), and Organic Law 3/2018 of 5 December on the Protection of Personal Data and Guarantee of Digital Rights (LOPDGDD), the express consent of users must be obtained on all websites that use non-essential cookies before users browse those websites.",
+
+    "titol_2": "WHAT ARE COOKIES?",
+    "text_2_1": "Cookies and other similar technologies, such as local shared objects, Flash cookies or pixels, are tools used by web servers to store and retrieve information about their visitors, as well as to ensure the proper functioning of the website.",
+    "text_2_2": "These technologies allow the web server to remember certain information relating to users, such as their preferences for viewing the pages on that server, usernames and passwords, products they are most interested in, etc.",
+
+    "titol_3": "COOKIES SUBJECT TO REGULATIONS AND EXEMPT COOKIES",
+    "text_3_1": "Under the EU Directive, the cookies that require users' informed consent are analytics, advertising and affiliate cookies. Technical cookies and those necessary for the operation of the website or for the provision of services expressly requested by the user are exempt.",
+
+    "titol_4": "TYPES OF COOKIES",
+    "subtitol_4_1": "ACCORDING TO PURPOSE",
+    "text_4_1": "Technical and functional cookies: These allow users to navigate a website, platform or application and use the various options or services available.",
+    "text_4_2": "Analytics cookies: These allow the party responsible for them to monitor and analyse the behaviour of users of the websites to which they are linked. The information collected through this type of cookie is used to measure activity on websites, applications or platforms and to create browsing profiles of users of these websites, applications and platforms, with the aim of introducing improvements based on the analysis of users' usage data.",
+    "text_4_3": "Advertising cookies: These allow advertising spaces that the publisher may have included on a website, application or platform through which the requested service is provided to be managed as effectively as possible, based on criteria such as the content displayed or the frequency with which advertisements are shown.",
+    "text_4_4": "Behavioural advertising cookies: These collect information about users' personal preferences and choices (retargeting) to allow advertising spaces that the publisher may have included on a website, application or platform through which the requested service is provided to be managed as effectively as possible.",
+    "text_4_5": "Social media cookies: These are installed by social media platforms on their services to allow you to share content with your friends and networks. Social media platforms have the ability to track your online activity outside their services. This may affect the content and messages you see on other services you visit.",
+    "text_4_6": "Affiliate cookies: These allow visits originating from other websites with which the website has an affiliate agreement (affiliate companies) to be tracked.",
+    "text_4_7": "Security cookies: These store encrypted information to prevent the data they contain from being vulnerable to malicious attacks by third parties.",
+    "subtitol_4_2": "ACCORDING TO OWNERSHIP",
+    "text_4_8": "First-party cookies: These are sent to the user's terminal equipment from a device or domain managed by the publisher itself and from which the service requested by the user is provided.",
+    "text_4_9": "Third-party cookies: These are sent to the user's terminal equipment from a device or domain that is not managed by the publisher, but by another entity that processes the data obtained through the cookies.",
+
+    "subtitol_4_3": "ACCORDING TO STORAGE PERIOD",
+    "text_4_10": "Session cookies: These are a type of cookie designed to collect and store data while the user accesses a website.",
+    "text_4_11": "Persistent cookies: These are a type of cookie in which data remains stored on the user's terminal equipment and can be accessed and processed for a period defined by the party responsible for the cookie, which may range from a few minutes to several years.",
+
+    "tractament_tit": "PROCESSING OF PERSONAL DATA",
+    "tractament_intro": "{company} is the Data Controller responsible for processing the personal data of the Data Subject and hereby informs them that such data will be processed in accordance with the provisions of Regulation (EU) 2016/679 of 27 April 2016 (GDPR). The following information regarding the processing is therefore provided:",
+
+    "tractament_finalitat_tit": "Purposes of processing:",
+    "tractament_finalitat": "As specified in the section concerning the cookies used on this website.",
+
+    "tractament_legitimacio_tit": "Legal basis for processing:",
+    "tractament_legitimacio": "Except in cases where processing is necessary for website navigation, the legal basis is the consent of the Data Subject (Article 6(1)(a) GDPR).",
+
+    "tractament_conservacio_tit": "Data retention criteria:",
+    "tractament_conservacio": "As specified in the section concerning the cookies used on the website.",
+
+    "tractament_comunicacio_tit": "Disclosure of data:",
+    "tractament_comunicacio": "Data will not be disclosed to third parties, except in the case of third-party cookies or where required by law.",
+
+    "tractament_drets_tit": "Rights of the Data Subject:",
+    "tractament_dret1": "The right to withdraw consent at any time.",
+    "tractament_dret2": "The right to access, rectify and erase their personal data, the right to data portability, and the right to restrict or object to its processing.",
+
+    "tractament_contacte_tit": "Contact details for exercising your rights:",
+    "tractament_contacte": "{company}, {address}. Email: {email}.",
+    "titol_6": "COOKIES USED ON THIS WEBSITE",
+    "text_6_1": "The cookies identified in the documentation provided are listed below. Third-party cookies may depend on the external services integrated into the website and the terms and conditions of the relevant provider. Their actual installation and availability may vary depending on the service configuration and the user's consent.",
+    "subtitol_6_1": "COOKIES CONTROLLED BY THE PUBLISHER",
+    "subtitol_6_2": "Technical and functional",
+
+    "table_owner": "Owner",
+    "table_cookie": "Cookie",
+    "table_purpose": "Purpose",
+    "table_duration": "Duration",
+
+    "tech_1_owner": "{domain}",
+    "tech_1_cookie": "cookie_consent",
+    "tech_1_purpose": "Cookie required for the use of the options and services provided by the website.",
+    "tech_1_duration": "1 year",
+
+    "tech_2_owner": "{domain}",
+    "tech_2_cookie": "NEXT_LOCALE",
+    "tech_2_purpose": "Cookie required for the use of the options and services provided by the website.",
+    "tech_2_duration": "4 hours",
+
+    "tech_3_owner": "google.com",
+    "tech_3_cookie": "__gsas",
+    "tech_3_purpose": "Cookie required for the use of the options and services provided by the website, according to the classification in the documentation provided.",
+    "tech_3_duration": "1 year",
+
+    "tech_4_owner": "google.com",
+    "tech_4_cookie": "AEC",
+    "tech_4_purpose": "Cookie required for the use of the options and services provided by the website, according to the classification in the documentation provided.",
+    "tech_4_duration": "5 months",
+
+    "tech_5_owner": "google.com",
+    "tech_5_cookie": "OGPC",
+    "tech_5_purpose": "Cookie required for the use of the options and services provided by the website, according to the classification in the documentation provided.",
+    "tech_5_duration": "2 days",
+
+    "tech_6_owner": "Google",
+    "tech_6_cookie": "SEARCH_SAMESITE",
+    "tech_6_purpose": "SameSite prevents the browser from sending this cookie along with cross-site requests. Its main purpose is to mitigate the risk of cross-origin information leakage. It also provides some protection against cross-site request forgery attacks.",
+    "tech_6_duration": "6 months",
+
+    "tech_7_owner": "google.com",
+    "tech_7_cookie": "SOCS",
+    "tech_7_purpose": "Cookie required for the use of the options and services provided by the website, according to the classification in the documentation provided.",
+    "tech_7_duration": "6 months",
+
+    "subtitol_6_3": "Third-Party Google Cookies Listed in the Reference Document",
+"text_6_2": "The following cookies are included in the list provided by the lawyer. They should not be regarded as confirmation that {company} uses advertising or tracking services. They may be associated with Google services integrated into the website, such as Google Maps. Their actual activation and classification must be verified against the actual operation of the service.",
+
+"google_1_owner": "google.com",
+"google_1_cookie": "__Secure-1PAPISID",
+"google_1_purpose": "Used to deliver more relevant advertisements, for ad targeting and to maintain the security of advertising sessions.",
+"google_1_duration": "7 months",
+
+"google_2_owner": "google.com",
+"google_2_cookie": "__Secure-1PSID",
+"google_2_purpose": "Google Ads advertising cookie.",
+"google_2_duration": "7 months",
+
+"google_3_owner": "google.com",
+"google_3_cookie": "__Secure-1PSIDCC",
+"google_3_purpose": "Google Ads advertising cookie.",
+"google_3_duration": "7 months",
+
+"google_4_owner": "Google",
+"google_4_cookie": "__Secure-3PAPISID",
+"google_4_purpose": "These cookies are used to deliver advertisements that are more relevant to you and your interests.",
+"google_4_duration": "7 months",
+
+"google_5_owner": "Google",
+"google_5_cookie": "__Secure-3PSID",
+"google_5_purpose": "These cookies are used to deliver advertisements that are more relevant to you and your interests.",
+"google_5_duration": "7 months",
+
+"google_6_owner": "google.com",
+"google_6_cookie": "__Secure-3PSIDCC",
+"google_6_purpose": "Google Ads advertising cookie.",
+"google_6_duration": "7 months",
+
+"google_7_owner": "google.com",
+"google_7_cookie": "__Secure-STRP",
+"google_7_purpose": "Google Ads advertising cookie.",
+"google_7_duration": "Session",
+
+"google_8_owner": "Google",
+"google_8_cookie": "APISID",
+"google_8_purpose": "Enables certain Google tools to be downloaded and certain preferences to be saved, such as the number of search results per page or whether the SafeSearch filter is enabled. It also customises the advertisements displayed in Google Search.",
+"google_8_duration": "7 months",
+
+"google_9_owner": "Google",
+"google_9_cookie": "DV",
+"google_9_purpose": "These cookies are used to collect website statistics and track conversion rates and the personalisation of Google advertisements.",
+"google_9_duration": "Session",
+
+"google_10_owner": "Google",
+"google_10_cookie": "HSID",
+"google_10_purpose": "Enables certain Google tools to be downloaded and certain preferences to be saved, such as the number of search results per page or whether the SafeSearch filter is enabled. It also customises the advertisements displayed in Google Search.",
+"google_10_duration": "7 months",
+
+"google_11_owner": "Google",
+"google_11_cookie": "NID",
+"google_11_purpose": "These cookies are used to collect website statistics and track conversion rates and the personalisation of Google advertisements.",
+"google_11_duration": "7 months",
+"google_12_owner": "Google",
+"google_12_cookie": "SAPISID",
+"google_12_purpose": "Enables certain Google tools to be downloaded and certain preferences to be saved, such as the number of search results per page or whether the SafeSearch filter is enabled. It also customises the advertisements displayed in Google Search.",
+"google_12_duration": "7 months",
+
+"google_13_owner": "Google",
+"google_13_cookie": "SID",
+"google_13_purpose": "Enables certain Google tools to be downloaded and certain preferences to be saved, such as the number of search results per page or whether the SafeSearch filter is enabled. It also customises the advertisements displayed in Google Search.",
+"google_13_duration": "7 months",
+
+"google_14_owner": "Google",
+"google_14_cookie": "SIDCC",
+"google_14_purpose": "Enables certain Google tools to be downloaded and certain preferences to be saved, such as the number of search results per page or whether the SafeSearch filter is enabled. It also customises the advertisements displayed in Google Search.",
+"google_14_duration": "7 months",
+
+"google_15_owner": "Google",
+"google_15_cookie": "SSID",
+"google_15_purpose": "Enables certain Google tools to be downloaded and certain preferences to be saved, such as the number of search results per page or whether the SafeSearch filter is enabled. It also customises the advertisements displayed in Google Search.",
+"google_15_duration": "7 months",
+
+"titol_7": "THIRD-PARTY COOKIES",
+"text_7_1": "Third-party services are beyond the publisher's control. Providers may change their terms of service, purposes and use of cookies, etc. at any time.",
+"text_7_2": "This website incorporates third-party content through Google Maps iframes to display maps and locations. When this content is loaded, Google may set cookies or use other data storage and processing technologies in accordance with its own policies. The website does not currently incorporate its own analytics services or advertising or tracking tools such as Google Analytics or Meta Pixel.",
+"subtitol_7_1": "EXTERNAL PROVIDERS USED BY THIS WEBSITE",
+"table_provider": "Provider",
+"table_privacy": "Privacy Policy",
+"provider_no_link": "Please refer to Google's Privacy Policy indicated above.",
+
+"titol_8": "COOKIE SETTINGS PANEL",
+"text_8_1": "This panel allows you to configure which cookies the website may install in your browser, with the exception of technical or functional cookies that are necessary for browsing and for using the various options or services provided.",
+"text_8_2": "Cookie panel",
+
+"titol_9": "HOW TO MANAGE COOKIES IN YOUR BROWSER",
+"browser_action_1": "Delete cookies from your device",
+"browser_text_1": "Cookies already stored on a device can be deleted by clearing the browser history, which removes cookies from all websites visited. However, this may also result in the loss of some saved information (for example, login details or website preferences).",
+"browser_action_2": "Manage cookies for specific websites",
+"browser_text_2": "To have more precise control over cookies for individual websites, users can adjust their privacy and cookie settings in their browser.",
+
+"browser_action_3": "Block cookies",
+"browser_text_3": "Although most modern browsers can be configured to prevent cookies from being installed on devices, this may require certain preferences to be adjusted manually each time a website or page is visited. In addition, some services and features may not function properly (for example, profile-based logins).",
+
+"titol_10": "HOW TO DELETE COOKIES IN THE MOST COMMON BROWSERS",
+
+"browser_chrome": "Chrome",
+"browser_chrome_url": "http://support.google.com/chrome/answer/95647?hl=en",
+
+"browser_edge": "Edge",
+"browser_edge_url": "https://support.microsoft.com/en-us/microsoft-edge/delete-cookies-in-microsoft-edge-63947406-40ac-c3b8-57b9-2a946a29ae09",
+
+"browser_explorer": "Internet Explorer",
+"browser_explorer_url": "https://support.microsoft.com/en-us/help/278835/how-to-delete-cookie-files-in-internet-explorer",
+
+"browser_firefox": "Firefox",
+"browser_firefox_url": "https://www.mozilla.org/en-US/privacy/websites/#cookies",
+
+"browser_safari": "Safari",
+"browser_safari_url": "https://support.apple.com/en-us/guide/safari/sfri11471/mac",
+
+"browser_opera": "Opera",
+"browser_opera_url": "https://help.opera.com/en/latest/security-and-privacy/#clearBrowsingData",
+
+"cookies_version": "Version: {version}"
+
+},
+
+"seguretat": {
+  "title": "Security Policy",
+  "last_update": "Last updated: {version}",
+
+  "titol_1": "1. Purpose",
+  "text_1": "The purpose of this policy is to describe the security measures implemented by {company} to protect the information processed through its website.",
+
+  "titol_2": "2. Infrastructure",
+  "text_2": "The website is hosted on a private virtual private server (VPS), managed directly by BYTCAT DIGITAL SOLUTIONS and contracted through an external cloud infrastructure service provider.",
+
+  "titol_3": "3. Technical Security Measures",
+  "text_3": "The website uses a secure HTTPS connection to protect data transmission. In addition, secure server configuration measures, regular system updates and access controls based on credentials are implemented.",
+
+  "titol_4": "4. Data Processing and Storage",
+  "text_4": "Data received through the contact form (name, email address and telephone number) is received by email, a system that has its own security measures. Data belonging to users who consent to receiving commercial communications is stored in the database of the Listmonk email delivery platform, hosted on the same server managed by {company}, with restricted access. In both cases, data is retained only for the periods specified in the Privacy Policy, and users may request its deletion at any time.",
+
+  "titol_5": "5. Backups",
+  "text_5": "Regular backups of systems and databases are performed and stored securely in order to ensure the availability and recovery of information in the event of an incident.",
+
+  "titol_6": "6. Access to Information",
+  "text_6": "Access to the information received is restricted exclusively to authorised personnel of {company}.",
+
+  "titol_7": "7. External Providers",
+  "text_7": "The cloud infrastructure provider acts as a data processor under a contract that guarantees the confidentiality, integrity and security of the data processed, in accordance with Article 28 of the GDPR.",
+
+  "titol_8": "8. Incident Prevention",
+  "text_8": "Technical and organisational measures are implemented to prevent unauthorised access, data loss or improper use of information.",
+
+  "titol_9": "9. Notification of Personal Data Breaches",
+  "text_9": "If a personal data breach is detected that poses a risk to the rights and freedoms of users, {company} will notify the Spanish Data Protection Agency within a maximum of 72 hours of becoming aware of the breach, as established in Article 33 of the GDPR. If the risk is high, the affected users will also be informed directly, in accordance with Article 34 of the GDPR.",
+
+  "titol_10": "10. Security Limitations",
+  "text_10": "Despite the measures adopted, no system connected to the internet can guarantee absolute security.",
+
+  "titol_11": "11. Contact",
+  "text_11": "For any enquiries relating to information security, you can contact {email}."
+}
 }

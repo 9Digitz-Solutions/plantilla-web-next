@@ -5,7 +5,14 @@
   },
 
 
-
+"legal": {
+  "title": "Quelle politique souhaitez-vous consulter ?",
+  "subtitle": "Hé ! Cette page n'est pas censée exister ! Nous comprenons qu'en naviguant, vous ayez fini par échouer ici... Si vous recherchez nos politiques, sélectionnez celle que vous souhaitiez consulter.",
+  "privacy": "Politique de confidentialité",
+  "legal_notice": "Mentions légales",
+  "security": "Politique de sécurité",
+  "cookie": "Politique relative aux cookies"
+},
 
 "avis": {
   "lssi_tit": "LOI SUR LES SERVICES DE LA SOCIÉTÉ DE L'INFORMATION (LSSI)",

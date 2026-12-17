@@ -4,6 +4,16 @@
     "description": "Descripció base"
   },
 
+  "legal": {
+  "title": "Which policy would you like to read?",
+  "subtitle": "Hey! This page isn't supposed to exist! We understand that, while browsing, you may have ended up here by mistake... If you're looking for our policies, select the one you intended to read.",
+  "privacy": "Privacy Policy",
+  "legal_notice": "Legal Notice",
+  "security": "Security Policy",
+  "cookie": "Cookie Policy"
+},
+
+
 "avis": {
   "lssi_tit": "INFORMATION SOCIETY SERVICES ACT (LSSI)",
   "lssi_p1": "{company}, the entity responsible for this website, hereinafter referred to as the CONTROLLER, makes this document available to users in order to comply with the obligations established under Spanish Law 34/2002 of 11 July on Information Society Services and Electronic Commerce (LSSICE), Official State Gazette (BOE) No. 166, and to inform all website users of the terms and conditions of use.",

@@ -77,7 +77,7 @@ export default async function LocaleLayout({
   params,
 }: Props) {
   const { locale } = await params;
-  const messages = (await import(`@/messages/${locale}.json`)).default;
+  const messages = (await import(`@/i18n/translations/${locale}.json`)).default;
 
   return (
     <div lang={locale}>

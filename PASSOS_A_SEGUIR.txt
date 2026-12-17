@@ -18,7 +18,7 @@ Els de marqueting ens mourem per poques carpetes, si no surt en aquest llistat n
     
     /i18n -> un sol arxiu routing.ts on hi haurà les traduccions de cada url, quants més idiomes i més pàgines, més llarg serà l'arxiu 
 
-    /messages -> les traduccions de la pàgina, separades per idioma
+    /i18n/translations -> les traduccions de la pàgina, separades per idioma
 
     /public -> s'hi guarda tot el material visual i de marca
     /public/icons -> icones, svg i similars
